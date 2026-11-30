@@ -455,3 +455,13 @@ The add-currency search mounts and focuses within the user's opening tap. On mob
 The currency picker keeps Fiat and Crypto icon buttons inside the search field, with Fiat selected on each opening. Both have accessible labels, a visible selected state and 44px tap targets; pointer selection keeps the search field focused. Use the short placeholder “Search”. On mobile, Done sits at the top right in place of the close icon, the footer is removed, and the header-to-search gap is 10px. Desktop retains its close icon and footer Done button. Keep a stable scrollbar gutter and inset row add/check icons by 16px so they do not collide with the scrollbar. These changes apply to Pocket and Signal.
 
 A regular FX weekend is a healthy static blue status when the displayed currencies are fiat, delivery has been confirmed, and their closing quotes were valid. The status popup says “Weekend rates · markets closed”. Evaluate closing freshness at Friday 16:59 New York time, until Sunday 17:05, using Friday's daylight-saving offset. Do not excuse an outage that began before the close, missing data, unconfirmed saved data, an offline connection or stale crypto. Keep actual observation dates and all backend collection schedules unchanged.
+
+
+## Public release distribution — 30 November 2026
+
+Stable releases provide versioned Linux AMD64 and ARM64 Docker images, source downloads, release notes and a Compose file.
+Release checks verify the clean public Git ancestry, package/tag agreement, dependencies, built output and hardened containers
+before publication. Provider keys and databases stay outside source archives and images. Existing browser preferences,
+offline functionality and server data survive upgrades; release notes describe any migration requirements.
+
+See [installation and upgrades](docs/releases.md).

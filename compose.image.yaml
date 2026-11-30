@@ -1,0 +1,28 @@
+services:
+  noat:
+    image: ghcr.io/alilinen/noat:${NOAT_VERSION:-0.1.6}
+    restart: unless-stopped
+    init: true
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      ORIGIN: ${ORIGIN:-http://localhost:3000}
+      NOAT_DATABASE_PATH: /data/rates.sqlite
+      BODY_SIZE_LIMIT: 65536
+    ports:
+      - "${NOAT_BIND_ADDRESS:-127.0.0.1}:3000:3000"
+    volumes:
+      - noat-data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    mem_limit: ${NOAT_MEMORY_LIMIT:-512m}
+    cpus: ${NOAT_CPU_LIMIT:-1.0}
+    pids_limit: 128
+
+volumes:
+  noat-data:

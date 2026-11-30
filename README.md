@@ -3,9 +3,14 @@
 Noat is an MIT-licensed currency converter with Pocket and Signal layouts, a calculator, interactive history,
 currency-strength indices, reorderable currencies, local preferences and offline support after an initial online visit.
 
-Current release: **v0.1.5**. See [release notes](CHANGELOG.md).
+Current release: **v0.1.6**. See [release notes](CHANGELOG.md).
 
 ## Self-host with Docker
+
+Ready-built Linux AMD64 and ARM64 images are published at **`ghcr.io/alilinen/noat:0.1.6`**.
+Download `compose.image.yaml` and `.env.example` from the [latest release](https://github.com/alilinen/noat/releases/latest).
+Rename `.env.example` to `.env`, configure your installation and run `docker compose -f compose.image.yaml up -d`.
+See [installation and upgrades](docs/releases.md). The source-build instructions below remain supported.
 
 Requirements: Docker Engine and Docker Compose. Run one Noat instance per rate database.
 

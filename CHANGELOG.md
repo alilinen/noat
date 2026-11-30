@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.6 — 2026-11-30
+
+First packaged GitHub release of the Docker edition.
+
+- Publish versioned Linux AMD64 and ARM64 images, release notes, source archives and a ready-to-run Compose file.
+- Add release checks for the public commit history, dependencies, compiled output and hardened production containers.
+- Include Pocket and Signal, calculators, currency history, ECB indices, device-local preferences and offline support.
+- Retain the reviewed mobile currency picker, server-owned provider collection and SQLite storage.
+
+No new database migration is required for this release. Back up your existing data volume before upgrading; amounts, preferences, saved rates and history remain intact. Use your own optional provider keys in `.env`.
+
 ## 0.1.5 — 2026-11-29
 
 - Update package and release metadata to v0.1.5. This maintenance release uses the same Docker app implementation as v0.1.4.

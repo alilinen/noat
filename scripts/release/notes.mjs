@@ -1,0 +1,13 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+const version = JSON.parse(readFileSync('package.json', 'utf8')).version;
+if (!readFileSync('compose.image.yaml', 'utf8').includes(`NOAT_VERSION:-${version}`)) throw new Error('Compose must default to this release version');
+const changelog = readFileSync('CHANGELOG.md', 'utf8');
+const sections = changelog.split(/^## /m).filter(section => section.split('\n', 1)[0].split(' ')[0] === version);
+if (sections.length !== 1) throw new Error('Exactly one changelog section is required for this version');
+const body = sections[0].slice(sections[0].indexOf('\n')).trim();
+if (!body) throw new Error('Release notes cannot be empty');
+const repo = process.env.GH_REPO || 'alilinen/noat';
+if (!/^[a-zA-Z0-9-]+\/[a-zA-Z0-9_.-]+$/.test(repo)) throw new Error('Invalid repository');
+const notes = `${body}\n\nDocker: \`ghcr.io/${repo.toLowerCase()}:${version}\` (Linux AMD64 and ARM64).\n\nDownload \`compose.image.yaml\` and \`.env.example\` below. Rename \`.env.example\` to \`.env\`, set your own configuration, then run:\n\n\`\`\`sh\ndocker compose -f compose.image.yaml up -d\n\`\`\`\n\n[Installation and upgrades](https://github.com/${repo}/blob/v${version}/docs/releases.md). Back up the data volume before upgrading. No provider keys are included.\n`;
+if (!process.argv.includes('--check')) writeFileSync(process.argv[2] || '/tmp/noat-release-notes.md', notes);
+console.log(`Validated notes for v${version}`);
