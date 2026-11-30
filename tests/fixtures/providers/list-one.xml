@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ISO_4217 Pblshd="2026-09-17"><CcyTbl>
+  <CcyNtry><CcyNm>US Dollar</CcyNm><Ccy>USD</Ccy><CcyNbr>840</CcyNbr><CcyMnrUnts>2</CcyMnrUnts></CcyNtry>
+  <CcyNtry><CcyNm>Yen</CcyNm><Ccy>JPY</Ccy><CcyNbr>392</CcyNbr><CcyMnrUnts>0</CcyMnrUnts></CcyNtry>
+  <CcyNtry><CcyNm IsFund="true">Example Fund</CcyNm><Ccy>XFD</Ccy><CcyNbr>901</CcyNbr><CcyMnrUnts>2</CcyMnrUnts></CcyNtry>
+</CcyTbl></ISO_4217>

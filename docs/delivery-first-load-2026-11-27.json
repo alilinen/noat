@@ -1,0 +1,6252 @@
+{
+  "label": "before",
+  "targets": [
+    {
+      "origin": "http://127.0.0.1:14224",
+      "label": "before"
+    },
+    {
+      "origin": "http://127.0.0.1:14225",
+      "label": "after"
+    }
+  ],
+  "measuredAt": "2026-11-27T21:34:57.431Z",
+  "browser": "149.0.7827.54",
+  "settings": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "deviceScaleFactor": 3,
+    "cpuSlowdown": 4,
+    "latencyMs": 150,
+    "downloadBitsPerSecond": 1600000,
+    "uploadBitsPerSecond": 750000,
+    "appearances": [
+      "pocket",
+      "signal"
+    ],
+    "runs": 5
+  },
+  "snapshot": {
+    "revision": 4764,
+    "generatedAt": "2026-11-27T13:57:47.586Z",
+    "currencies": 189
+  },
+  "limitations": [
+    "Local server: excludes public DNS, TLS and geographic server latency.",
+    "Throttling is applied to the page target; service-worker background throughput is not a controlled speed measurement.",
+    "Wire bytes count completed response bodies at the readiness mark, excluding in-flight bytes and HTTP headers.",
+    "editAutomationElapsedMs includes automation/focus latency and is not an INP measurement."
+  ],
+  "samples": [
+    {
+      "build": "before",
+      "run": 1,
+      "interfaceReadyMs": 1487.6000003814697,
+      "ratesReadyMs": 2678.1000003814697,
+      "lcpMs": 872,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 872,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 233.39999961853027,
+          "endMs": 391.3999996185303,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 234.80000019073486,
+          "endMs": 518.3999996185303,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 235.69999980926514,
+          "endMs": 608.1999998092651,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 235.80000019073486,
+          "endMs": 414.1000003814697,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 235.80000019073486,
+          "endMs": 451.5,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 235.89999961853027,
+          "endMs": 429.69999980926514,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 236.60000038146973,
+          "endMs": 676.1000003814697,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 236.69999980926514,
+          "endMs": 736,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 237.10000038146973,
+          "endMs": 1006.6000003814697,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 237.19999980926514,
+          "endMs": 818.6000003814697,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 237.19999980926514,
+          "endMs": 939.3999996185303,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 237.60000038146973,
+          "endMs": 895,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 237.69999980926514,
+          "endMs": 654.5,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 237.69999980926514,
+          "endMs": 887.1000003814697,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 238.30000019073486,
+          "endMs": 579.6999998092651,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 238.39999961853027,
+          "endMs": 601.3999996185303,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 238.5,
+          "endMs": 624.8000001907349,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 239.19999980926514,
+          "endMs": 927.8000001907349,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 693.8000001907349,
+          "endMs": 984.6000003814697,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 706.8000001907349,
+          "endMs": 1366.6999998092651,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 706.8999996185303,
+          "endMs": 1426.3000001907349,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 769.1000003814697,
+          "endMs": 1471.1999998092651,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 801.6999998092651,
+          "endMs": 1463.1999998092651,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 851.8000001907349,
+          "endMs": 1516.3000001907349,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 852.5,
+          "endMs": 1202.6999998092651,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 852.8999996185303,
+          "endMs": 1524.1999998092651,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 853,
+          "endMs": 1396.3000001907349,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 853.1000003814697,
+          "endMs": 1553.3999996185303,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 853.8000001907349,
+          "endMs": 1358.3999996185303,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 930,
+          "endMs": 1171.3000001907349,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1210.3999996185303,
+          "endMs": 1876.8000001907349,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1316.5,
+          "endMs": 1883.3000001907349,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1318.8000001907349,
+          "endMs": 2379.5,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1320.5,
+          "endMs": 2507.300000190735,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1498.5,
+          "endMs": 1906.6999998092651,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1894.1999998092651,
+          "endMs": 1889.5,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2900.6000003814697,
+      "editAutomationElapsedMs": 196.4000005722046,
+      "wireBodyBytesToRates": 295047,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": [],
+      "offlineCache": {
+        "names": [
+          "workbox-precache-v2-http://127.0.0.1:14224/"
+        ],
+        "entries": 229,
+        "decodedBytes": 2622135,
+        "inspectedAtMs": 3547.300000190735
+      },
+      "cachedOfflineReadyMs": 629.3999996185303
+    },
+    {
+      "build": "after",
+      "run": 1,
+      "interfaceReadyMs": 1710.9000005722046,
+      "ratesReadyMs": 1953.6000003814697,
+      "lcpMs": 656,
+      "layoutShift": 0.000013465987528789353,
+      "fcpMs": 656,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 180.10000038146973,
+          "endMs": 348.4000005722046,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 180.69999980926514,
+          "endMs": 498.6000003814697,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 181.10000038146973,
+          "endMs": 595.9000005722046,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 181.19999980926514,
+          "endMs": 377.9000005722046,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 181.19999980926514,
+          "endMs": 572,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 181.80000019073486,
+          "endMs": 677,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 181.80000019073486,
+          "endMs": 684.6000003814697,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 182.10000038146973,
+          "endMs": 692.1000003814697,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 182.19999980926514,
+          "endMs": 1029.9000005722046,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 182.30000019073486,
+          "endMs": 791,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 182.30000019073486,
+          "endMs": 887.6000003814697,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 182.30000019073486,
+          "endMs": 1149.8000001907349,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 182.4000005722046,
+          "endMs": 1248.3000001907349,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 183.10000038146973,
+          "endMs": 534.9000005722046,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 183.4000005722046,
+          "endMs": 371.1000003814697,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 183.4000005722046,
+          "endMs": 521.1000003814697,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 183.69999980926514,
+          "endMs": 542.4000005722046,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 184.10000038146973,
+          "endMs": 1330,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 550,
+          "endMs": 1405.3000001907349,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 555.6999998092651,
+          "endMs": 1262.6999998092651,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 555.8000001907349,
+          "endMs": 1308.1999998092651,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 589.1999998092651,
+          "endMs": 1322.9000005722046,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 610,
+          "endMs": 1346,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 634.6000003814697,
+          "endMs": 1465.1000003814697,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 634.6999998092651,
+          "endMs": 1479.9000005722046,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 635.3000001907349,
+          "endMs": 1487.8000001907349,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 635.3000001907349,
+          "endMs": 1502,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 635.6999998092651,
+          "endMs": 1562.6999998092651,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 635.6999998092651,
+          "endMs": 1577.9000005722046,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 691.1000003814697,
+          "endMs": 1420.5,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1546.6999998092651,
+          "endMs": 1750.3000001907349,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1549,
+          "endMs": 1713,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2148.5,
+      "editAutomationElapsedMs": 165,
+      "wireBodyBytesToRates": 178892,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": [],
+      "offlineCache": {
+        "names": [
+          "workbox-precache-v2-http://127.0.0.1:14225/"
+        ],
+        "entries": 229,
+        "decodedBytes": 2626516,
+        "inspectedAtMs": 3325
+      },
+      "cachedOfflineReadyMs": 650.4000005722046
+    },
+    {
+      "build": "before",
+      "run": 1,
+      "interfaceReadyMs": 1846.6999998092651,
+      "ratesReadyMs": 2932.0999994277954,
+      "lcpMs": 616,
+      "layoutShift": 0.16647214595935425,
+      "fcpMs": 616,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 180.39999961853027,
+          "endMs": 339.79999923706055,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 180.5,
+          "endMs": 468,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 180.5,
+          "endMs": 623.1999998092651,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 181.39999961853027,
+          "endMs": 519.1999998092651,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 181.39999961853027,
+          "endMs": 557.0999994277954,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 181.5,
+          "endMs": 543.3999996185303,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 181.5,
+          "endMs": 624.1999998092651,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 182.19999980926514,
+          "endMs": 632.0999994277954,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 182.39999961853027,
+          "endMs": 1105.3999996185303,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 182.79999923706055,
+          "endMs": 751.7999992370605,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 182.79999923706055,
+          "endMs": 895.3999996185303,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 182.79999923706055,
+          "endMs": 1172.5,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 183.5,
+          "endMs": 1299.0999994277954,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 183.5999994277954,
+          "endMs": 474,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 184.29999923706055,
+          "endMs": 357.29999923706055,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 184.29999923706055,
+          "endMs": 362.3999996185303,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 184.39999961853027,
+          "endMs": 369.19999980926514,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 184.89999961853027,
+          "endMs": 1330.2999992370605,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 488.19999980926514,
+          "endMs": 1397.0999994277954,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 495.3999996185303,
+          "endMs": 1240.2999992370605,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 495.5,
+          "endMs": 1270.5999994277954,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 535.7999992370605,
+          "endMs": 1277.7999992370605,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 563.0999994277954,
+          "endMs": 1315.3999996185303,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 593.0999994277954,
+          "endMs": 1457.0999994277954,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 593.0999994277954,
+          "endMs": 1487.3999996185303,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 593.8999996185303,
+          "endMs": 1554.8999996185303,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 594.2999992370605,
+          "endMs": 1472.6999998092651,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 594.2999992370605,
+          "endMs": 1584.1999998092651,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 594.3999996185303,
+          "endMs": 1434.8999996185303,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 643.6999998092651,
+          "endMs": 1426.5999994277954,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1464.3999996185303,
+          "endMs": 1629.8999996185303,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1464.3999996185303,
+          "endMs": 1622,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1467.5,
+          "endMs": 1637.8999996185303,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1469.5,
+          "endMs": 2378.8999996185303,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1507.0999994277954,
+          "endMs": 2386.3999996185303,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1683.5,
+          "endMs": 2748.0999994277954,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1701.0999994277954,
+          "endMs": 1877.2999992370605,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1703.0999994277954,
+          "endMs": 2627.7999992370605,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1885.3999996185303,
+          "endMs": 1882.2999992370605,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 2412.199999809265,
+          "endMs": 2582.0999994277954,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 3123.7999992370605,
+      "editAutomationElapsedMs": 160.39999961853027,
+      "wireBodyBytesToRates": 371206,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": [],
+      "offlineCache": {
+        "names": [
+          "workbox-precache-v2-http://127.0.0.1:14224/"
+        ],
+        "entries": 229,
+        "decodedBytes": 2622135,
+        "inspectedAtMs": 3972.699999809265
+      },
+      "cachedOfflineReadyMs": 703.1999998092651
+    },
+    {
+      "build": "after",
+      "run": 1,
+      "interfaceReadyMs": 1708.5,
+      "ratesReadyMs": 1990,
+      "lcpMs": 588,
+      "layoutShift": 0.16636139442118644,
+      "fcpMs": 588,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 179.39999961853027,
+          "endMs": 340.30000019073486,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 179.5999994277954,
+          "endMs": 460.69999980926514,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 180.0999994277954,
+          "endMs": 616.8999996185303,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 180.19999980926514,
+          "endMs": 528.0999994277954,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 180.30000019073486,
+          "endMs": 549.5,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 180.30000019073486,
+          "endMs": 565.0999994277954,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 180.30000019073486,
+          "endMs": 624.8999996185303,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 181,
+          "endMs": 631.8999996185303,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 181.0999994277954,
+          "endMs": 903.1999998092651,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 181.0999994277954,
+          "endMs": 1134.5999994277954,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 181.69999980926514,
+          "endMs": 760.3999996185303,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 181.80000019073486,
+          "endMs": 1181,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 181.80000019073486,
+          "endMs": 1315.0999994277954,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 181.89999961853027,
+          "endMs": 363.0999994277954,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 181.89999961853027,
+          "endMs": 370,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 181.89999961853027,
+          "endMs": 475.19999980926514,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 182.89999961853027,
+          "endMs": 377.80000019073486,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 182.89999961853027,
+          "endMs": 1337.5999994277954,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 486.3999996185303,
+          "endMs": 1390,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 491,
+          "endMs": 1231.8999996185303,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 491.0999994277954,
+          "endMs": 1278.0999994277954,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 523.1999998092651,
+          "endMs": 1285.3000001907349,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 543.5999994277954,
+          "endMs": 1321.8000001907349,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 569.8000001907349,
+          "endMs": 1495,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 570.1999998092651,
+          "endMs": 1442,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 570.1999998092651,
+          "endMs": 1547,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 570.5999994277954,
+          "endMs": 1480.5999994277954,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 570.6999998092651,
+          "endMs": 1592.3000001907349,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 570.8000001907349,
+          "endMs": 1472.1999998092651,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 637.8999996185303,
+          "endMs": 1434.6999998092651,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1432,
+          "endMs": 1600.0999994277954,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1434.3999996185303,
+          "endMs": 1629.8999996185303,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1549.0999994277954,
+          "endMs": 1831.8000001907349,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2161.5999994277954,
+      "editAutomationElapsedMs": 148.79999923706055,
+      "wireBodyBytesToRates": 179470,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": [],
+      "offlineCache": {
+        "names": [
+          "workbox-precache-v2-http://127.0.0.1:14225/"
+        ],
+        "entries": 229,
+        "decodedBytes": 2626516,
+        "inspectedAtMs": 2924.5
+      },
+      "cachedOfflineReadyMs": 665.9000005722046
+    },
+    {
+      "build": "after",
+      "run": 2,
+      "interfaceReadyMs": 1664.8999996185303,
+      "ratesReadyMs": 1855.1999998092651,
+      "lcpMs": 608,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 608,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 181.19999980926514,
+          "endMs": 340.19999980926514,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 181.29999923706055,
+          "endMs": 461.19999980926514,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 181.39999961853027,
+          "endMs": 528.6999998092651,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 181.39999961853027,
+          "endMs": 624.1999998092651,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 182.0999994277954,
+          "endMs": 566.2999992370605,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 182.39999961853027,
+          "endMs": 550,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 182.39999961853027,
+          "endMs": 624.7999992370605,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 182.69999980926514,
+          "endMs": 633.2999992370605,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 182.89999961853027,
+          "endMs": 1128.7999992370605,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 183.29999923706055,
+          "endMs": 918.6999998092651,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 183.39999961853027,
+          "endMs": 761.5,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 183.39999961853027,
+          "endMs": 1195.1999998092651,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 183.5,
+          "endMs": 474.8999996185303,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 183.5,
+          "endMs": 1316,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 184.29999923706055,
+          "endMs": 362.8999996185303,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 184.5999994277954,
+          "endMs": 370.19999980926514,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 184.69999980926514,
+          "endMs": 378.5,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 184.69999980926514,
+          "endMs": 1352.1999998092651,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 486.8999996185303,
+          "endMs": 1397.6999998092651,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 492.5,
+          "endMs": 1240.0999994277954,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 492.69999980926514,
+          "endMs": 1270.0999994277954,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 531.5,
+          "endMs": 1285.5,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 555.1999998092651,
+          "endMs": 1322.7999992370605,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 589.3999996185303,
+          "endMs": 1511.1999998092651,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 589.5,
+          "endMs": 1442.6999998092651,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 590.1999998092651,
+          "endMs": 1479.7999992370605,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 590.1999998092651,
+          "endMs": 1555,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 590.2999992370605,
+          "endMs": 1585,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 590.8999996185303,
+          "endMs": 1472.2999992370605,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 648.5,
+          "endMs": 1427.7999992370605,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1469.5999994277954,
+          "endMs": 1630.1999998092651,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1501.8999996185303,
+          "endMs": 1697.7999992370605,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2015.0999994277954,
+      "editAutomationElapsedMs": 138.89999961853027,
+      "wireBodyBytesToRates": 178892,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 2,
+      "interfaceReadyMs": 1630,
+      "ratesReadyMs": 2425.1000003814697,
+      "lcpMs": 648,
+      "layoutShift": 0,
+      "fcpMs": 648,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 178.20000076293945,
+          "endMs": 338.70000076293945,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 179,
+          "endMs": 497.1000003814697,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 179.10000038146973,
+          "endMs": 593.8000001907349,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 179.5,
+          "endMs": 541.2000007629395,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 179.5,
+          "endMs": 572.2000007629395,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 179.9000005722046,
+          "endMs": 660.8000001907349,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 179.9000005722046,
+          "endMs": 668.9000005722046,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 180,
+          "endMs": 691.7000007629395,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 180,
+          "endMs": 893.9000005722046,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 180,
+          "endMs": 1043.9000005722046,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 180.10000038146973,
+          "endMs": 789.8000001907349,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 181,
+          "endMs": 1156.8000001907349,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 181.20000076293945,
+          "endMs": 1268.4000005722046,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 181.4000005722046,
+          "endMs": 369,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 181.4000005722046,
+          "endMs": 534.2000007629395,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 181.5,
+          "endMs": 377.1000003814697,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 181.9000005722046,
+          "endMs": 511.6000003814697,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 181.9000005722046,
+          "endMs": 1329.2000007629395,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 543.8000001907349,
+          "endMs": 1411,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 549.3000001907349,
+          "endMs": 1254.5,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 549.4000005722046,
+          "endMs": 1306.8000001907349,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 581.5,
+          "endMs": 1322.1000003814697,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 603.1000003814697,
+          "endMs": 1343.8000001907349,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 626.3000001907349,
+          "endMs": 1501.9000005722046,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 626.8000001907349,
+          "endMs": 1463.2000007629395,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 626.8000001907349,
+          "endMs": 1568.9000005722046,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 627.3000001907349,
+          "endMs": 1485.9000005722046,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 627.3000001907349,
+          "endMs": 1584.4000005722046,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 627.5,
+          "endMs": 1478.7000007629395,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 677.1000003814697,
+          "endMs": 1426.7000007629395,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1389.7000007629395,
+          "endMs": 1621,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1440.8000001907349,
+          "endMs": 1637.1000003814697,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1462.7000007629395,
+          "endMs": 1643.9000005722046,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1464,
+          "endMs": 2070.7000007629395,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1469.6000003814697,
+          "endMs": 2267.1000003814697,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1652.1000003814697,
+          "endMs": 1649.6000003814697,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2584.7000007629395,
+      "editAutomationElapsedMs": 141.10000038146973,
+      "wireBodyBytesToRates": 295047,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "after",
+      "run": 2,
+      "interfaceReadyMs": 1706.8000001907349,
+      "ratesReadyMs": 2005.0999994277954,
+      "lcpMs": 652,
+      "layoutShift": 0.1661386674913999,
+      "fcpMs": 652,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 180.89999961853027,
+          "endMs": 341.0999994277954,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 181.69999980926514,
+          "endMs": 497.30000019073486,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 181.69999980926514,
+          "endMs": 596.1999998092651,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 181.80000019073486,
+          "endMs": 363,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 182.30000019073486,
+          "endMs": 573,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 182.30000019073486,
+          "endMs": 663,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 182.69999980926514,
+          "endMs": 678.1999998092651,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 182.69999980926514,
+          "endMs": 692.5999994277954,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 182.69999980926514,
+          "endMs": 1053.6999998092651,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 182.80000019073486,
+          "endMs": 789.8999996185303,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 182.80000019073486,
+          "endMs": 887.8999996185303,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 183.5,
+          "endMs": 1158.8000001907349,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 183.5999994277954,
+          "endMs": 379,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 183.5999994277954,
+          "endMs": 535.8999996185303,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 183.5999994277954,
+          "endMs": 1278.8999996185303,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 183.69999980926514,
+          "endMs": 521.3999996185303,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 184.30000019073486,
+          "endMs": 542.6999998092651,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 184.39999961853027,
+          "endMs": 1331,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 552.1999998092651,
+          "endMs": 1413,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 557,
+          "endMs": 1255.0999994277954,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 557,
+          "endMs": 1308.6999998092651,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 588.3999996185303,
+          "endMs": 1323.3999996185303,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 606.8999996185303,
+          "endMs": 1346.1999998092651,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 632,
+          "endMs": 1503,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 632.0999994277954,
+          "endMs": 1465,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 632.0999994277954,
+          "endMs": 1570,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 633,
+          "endMs": 1488,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 633.0999994277954,
+          "endMs": 1481,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 633.0999994277954,
+          "endMs": 1592.6999998092651,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 686.5,
+          "endMs": 1435.5,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1395.8000001907349,
+          "endMs": 1675.8999996185303,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1398.5999994277954,
+          "endMs": 1660.8000001907349,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1543.8999996185303,
+          "endMs": 1847.6999998092651,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2192.0999994277954,
+      "editAutomationElapsedMs": 165.5,
+      "wireBodyBytesToRates": 179470,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 2,
+      "interfaceReadyMs": 1719.2999992370605,
+      "ratesReadyMs": 2758.0999994277954,
+      "lcpMs": 588,
+      "layoutShift": 0.16731325838618294,
+      "fcpMs": 588,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 180.19999980926514,
+          "endMs": 340,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 180.39999961853027,
+          "endMs": 467.69999980926514,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 180.39999961853027,
+          "endMs": 618.5999994277954,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 181.19999980926514,
+          "endMs": 527.5999994277954,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 181.19999980926514,
+          "endMs": 551.6999998092651,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 181.19999980926514,
+          "endMs": 565,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 181.39999961853027,
+          "endMs": 625.5999994277954,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 181.39999961853027,
+          "endMs": 632.5,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 181.39999961853027,
+          "endMs": 1128.6999998092651,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 182.29999923706055,
+          "endMs": 760.1999998092651,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 182.29999923706055,
+          "endMs": 910.1999998092651,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 182.29999923706055,
+          "endMs": 1180,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 182.39999961853027,
+          "endMs": 1314.8999996185303,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 182.5,
+          "endMs": 475.5999994277954,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 183.29999923706055,
+          "endMs": 363.5,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 183.39999961853027,
+          "endMs": 371.19999980926514,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 183.39999961853027,
+          "endMs": 377.5,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 183.5,
+          "endMs": 1338.5,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 486.69999980926514,
+          "endMs": 1398.1999998092651,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 490.5,
+          "endMs": 1240.2999992370605,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 490.5,
+          "endMs": 1277.5999994277954,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 522.3999996185303,
+          "endMs": 1285.5,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 540.5,
+          "endMs": 1323,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 564.6999998092651,
+          "endMs": 1495.8999996185303,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 564.7999992370605,
+          "endMs": 1443.2999992370605,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 564.7999992370605,
+          "endMs": 1593.6999998092651,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 565.5999994277954,
+          "endMs": 1480.1999998092651,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 565.5999994277954,
+          "endMs": 1555,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 565.6999998092651,
+          "endMs": 1472.5999994277954,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 640.1999998092651,
+          "endMs": 1434.7999992370605,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1437.5999994277954,
+          "endMs": 1601.8999996185303,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1438.0999994277954,
+          "endMs": 1630.1999998092651,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1440.2999992370605,
+          "endMs": 1638.5,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1441.7999992370605,
+          "endMs": 2177.2999992370605,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1456.5999994277954,
+          "endMs": 2364.699999809265,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1552.7999992370605,
+          "endMs": 1766.5,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1554.5,
+          "endMs": 2523,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1556.5999994277954,
+          "endMs": 2666.199999809265,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1773.1999998092651,
+          "endMs": 1770.3999996185303,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 2379,
+          "endMs": 2538,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 3077.7999992370605,
+      "editAutomationElapsedMs": 234.5,
+      "wireBodyBytesToRates": 371206,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 3,
+      "interfaceReadyMs": 1685.8000001907349,
+      "ratesReadyMs": 2444.699999809265,
+      "lcpMs": 616,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 616,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 198.89999961853027,
+          "endMs": 362.80000019073486,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 199.69999980926514,
+          "endMs": 490.69999980926514,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 199.69999980926514,
+          "endMs": 639.5,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 199.80000019073486,
+          "endMs": 542.1999998092651,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 200.5,
+          "endMs": 566,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 200.5,
+          "endMs": 572.3999996185303,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 200.5999994277954,
+          "endMs": 647.8999996185303,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 200.5999994277954,
+          "endMs": 654.6999998092651,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 201.30000019073486,
+          "endMs": 925,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 201.30000019073486,
+          "endMs": 1128.0999994277954,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 201.39999961853027,
+          "endMs": 766.6999998092651,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 202,
+          "endMs": 1201.5999994277954,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 202,
+          "endMs": 1323,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 202.0999994277954,
+          "endMs": 377.69999980926514,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 202.0999994277954,
+          "endMs": 497.69999980926514,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 202.19999980926514,
+          "endMs": 385.19999980926514,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 202.19999980926514,
+          "endMs": 391.8999996185303,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 202.89999961853027,
+          "endMs": 1404.5,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 508.80000019073486,
+          "endMs": 1360.0999994277954,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 513.1999998092651,
+          "endMs": 1246.6999998092651,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 513.1999998092651,
+          "endMs": 1293.0999994277954,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 547.0999994277954,
+          "endMs": 1300,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 566.5999994277954,
+          "endMs": 1337.8999996185303,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 592.6999998092651,
+          "endMs": 1516.8000001907349,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 593.1999998092651,
+          "endMs": 1456.8999996185303,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 593.3000001907349,
+          "endMs": 1494.1999998092651,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 593.3000001907349,
+          "endMs": 1562.3999996185303,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 593.3000001907349,
+          "endMs": 1606.5999994277954,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 594,
+          "endMs": 1479.3000001907349,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 663.1999998092651,
+          "endMs": 1449.5,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1437.3000001907349,
+          "endMs": 1615.5999994277954,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1492.0999994277954,
+          "endMs": 1652.1999998092651,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1519.6999998092651,
+          "endMs": 1674.5999994277954,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1524.3000001907349,
+          "endMs": 2133.0999994277954,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1527.0999994277954,
+          "endMs": 2290.0999994277954,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1682.8000001907349,
+          "endMs": 1680.3999996185303,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2611.699999809265,
+      "editAutomationElapsedMs": 146.30000019073486,
+      "wireBodyBytesToRates": 295047,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "after",
+      "run": 3,
+      "interfaceReadyMs": 1670,
+      "ratesReadyMs": 1870.5,
+      "lcpMs": 588,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 588,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 178.5,
+          "endMs": 339.20000076293945,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 178.60000038146973,
+          "endMs": 460.4000005722046,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 179.4000005722046,
+          "endMs": 617.2000007629395,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 179.5,
+          "endMs": 527.1000003814697,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 179.5,
+          "endMs": 557.6000003814697,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 179.60000038146973,
+          "endMs": 550.6000003814697,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 179.60000038146973,
+          "endMs": 625.5,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 179.70000076293945,
+          "endMs": 632.5,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 179.70000076293945,
+          "endMs": 1119.6000003814697,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 180.5,
+          "endMs": 910.9000005722046,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 180.80000019073486,
+          "endMs": 746,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 180.80000019073486,
+          "endMs": 1188,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 180.9000005722046,
+          "endMs": 475.5,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 180.9000005722046,
+          "endMs": 1308,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 181,
+          "endMs": 363.20000076293945,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 181,
+          "endMs": 369.1000003814697,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 181.70000076293945,
+          "endMs": 377,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 181.9000005722046,
+          "endMs": 1344.5,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 484.70000076293945,
+          "endMs": 1404.9000005722046,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 489.70000076293945,
+          "endMs": 1246.8000001907349,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 490.1000003814697,
+          "endMs": 1277.6000003814697,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 521.6000003814697,
+          "endMs": 1284.4000005722046,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 540.8000001907349,
+          "endMs": 1321.9000005722046,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 567,
+          "endMs": 1502.5,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 567.1000003814697,
+          "endMs": 1442.2000007629395,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 567.2000007629395,
+          "endMs": 1479.2000007629395,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 567.2000007629395,
+          "endMs": 1562,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 567.3000001907349,
+          "endMs": 1592.3000001907349,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 568.1000003814697,
+          "endMs": 1464.3000001907349,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 641.7000007629395,
+          "endMs": 1435.2000007629395,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1474.9000005722046,
+          "endMs": 1638.2000007629395,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1503.9000005722046,
+          "endMs": 1696.8000001907349,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2045.2000007629395,
+      "editAutomationElapsedMs": 149.60000038146973,
+      "wireBodyBytesToRates": 178892,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 3,
+      "interfaceReadyMs": 1696.7000007629395,
+      "ratesReadyMs": 2811.2000007629395,
+      "lcpMs": 652,
+      "layoutShift": 0.16624941902956772,
+      "fcpMs": 652,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 179.70000076293945,
+          "endMs": 340.1000003814697,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 179.80000019073486,
+          "endMs": 498.30000019073486,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 179.9000005722046,
+          "endMs": 596,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 180.60000038146973,
+          "endMs": 541.8000001907349,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 180.80000019073486,
+          "endMs": 573.3000001907349,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 180.9000005722046,
+          "endMs": 671,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 180.9000005722046,
+          "endMs": 677.7000007629395,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 181.20000076293945,
+          "endMs": 692.7000007629395,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 181.30000019073486,
+          "endMs": 790.6000003814697,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 181.30000019073486,
+          "endMs": 888.4000005722046,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 181.30000019073486,
+          "endMs": 1037.2000007629395,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 181.4000005722046,
+          "endMs": 1150.7000007629395,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 182.10000038146973,
+          "endMs": 1262.2000007629395,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 182.20000076293945,
+          "endMs": 534.5,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 182.9000005722046,
+          "endMs": 370.4000005722046,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 183,
+          "endMs": 377.70000076293945,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 183.60000038146973,
+          "endMs": 512.5,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 183.70000076293945,
+          "endMs": 1331,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 544.3000001907349,
+          "endMs": 1419.4000005722046,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 549.7000007629395,
+          "endMs": 1277.6000003814697,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 549.7000007629395,
+          "endMs": 1307,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 583.2000007629395,
+          "endMs": 1315.5,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 602.2000007629395,
+          "endMs": 1345.9000005722046,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 626.7000007629395,
+          "endMs": 1465.1000003814697,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 627.5,
+          "endMs": 1473.2000007629395,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 627.5,
+          "endMs": 1487.5,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 627.6000003814697,
+          "endMs": 1502.6000003814697,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 628,
+          "endMs": 1682.3000001907349,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 628.1000003814697,
+          "endMs": 1593.3000001907349,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 685.8000001907349,
+          "endMs": 1434.9000005722046,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1382.1000003814697,
+          "endMs": 1577,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1382.6000003814697,
+          "endMs": 1870.5,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1384.4000005722046,
+          "endMs": 1660.9000005722046,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1385.9000005722046,
+          "endMs": 2252.4000005722046,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1402.6000003814697,
+          "endMs": 2296.6000003814697,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1516.3000001907349,
+          "endMs": 1743.4000005722046,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1517.2000007629395,
+          "endMs": 2507.2000007629395,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1534.1000003814697,
+          "endMs": 2657.1000003814697,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1754.1000003814697,
+          "endMs": 1751.1000003814697,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 2308,
+          "endMs": 2477.800000190735,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2982.1000003814697,
+      "editAutomationElapsedMs": 149.10000038146973,
+      "wireBodyBytesToRates": 371206,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "after",
+      "run": 3,
+      "interfaceReadyMs": 1672.7999992370605,
+      "ratesReadyMs": 2012.7999992370605,
+      "lcpMs": 648,
+      "layoutShift": 0.1661386674913999,
+      "fcpMs": 648,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 178,
+          "endMs": 331.0999994277954,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 178.69999980926514,
+          "endMs": 489.19999980926514,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 179.0999994277954,
+          "endMs": 354.29999923706055,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 179.0999994277954,
+          "endMs": 564.1999998092651,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 179.0999994277954,
+          "endMs": 587.5,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 179.0999994277954,
+          "endMs": 659.6999998092651,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 179.79999923706055,
+          "endMs": 661,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 179.79999923706055,
+          "endMs": 684.3999996185303,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 179.79999923706055,
+          "endMs": 1036.3999996185303,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 179.89999961853027,
+          "endMs": 782.7999992370605,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 179.89999961853027,
+          "endMs": 887.1999998092651,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 180.5999994277954,
+          "endMs": 534.5999994277954,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 180.5999994277954,
+          "endMs": 1148.7999992370605,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 180.5999994277954,
+          "endMs": 1261.7999992370605,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 180.69999980926514,
+          "endMs": 369.29999923706055,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 181.29999923706055,
+          "endMs": 504.3999996185303,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 181.39999961853027,
+          "endMs": 526.3999996185303,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 181.39999961853027,
+          "endMs": 1403.8999996185303,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 545.5,
+          "endMs": 1322.1999998092651,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 551,
+          "endMs": 1247.5,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 551.0999994277954,
+          "endMs": 1299.2999992370605,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 582.5999994277954,
+          "endMs": 1314.1999998092651,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 601.7999992370605,
+          "endMs": 1336.2999992370605,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 627.0999994277954,
+          "endMs": 1494.5,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 627.8999996185303,
+          "endMs": 1456.7999992370605,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 628.0999994277954,
+          "endMs": 1479.1999998092651,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 628.0999994277954,
+          "endMs": 1561.3999996185303,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 628.6999998092651,
+          "endMs": 1576.8999996185303,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 628.8999996185303,
+          "endMs": 1472.1999998092651,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 669.8999996185303,
+          "endMs": 1418.6999998092651,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1377,
+          "endMs": 1667.1999998092651,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1380.1999998092651,
+          "endMs": 1645.3999996185303,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1512.0999994277954,
+          "endMs": 1847.5,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2181.3999996185303,
+      "editAutomationElapsedMs": 148.69999980926514,
+      "wireBodyBytesToRates": 179470,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": []
+    },
+    {
+      "build": "after",
+      "run": 4,
+      "interfaceReadyMs": 1299.5999994277954,
+      "ratesReadyMs": 1741.3999996185303,
+      "lcpMs": 712,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 712,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 180.0999994277954,
+          "endMs": 340.8999996185303,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 180.69999980926514,
+          "endMs": 468.0999994277954,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 181.0999994277954,
+          "endMs": 550.8999996185303,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 181.5999994277954,
+          "endMs": 363.3999996185303,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 181.5999994277954,
+          "endMs": 400.8999996185303,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 181.69999980926514,
+          "endMs": 377.8999996185303,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 182.30000019073486,
+          "endMs": 625.8000001907349,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 182.30000019073486,
+          "endMs": 692.5999994277954,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 182.30000019073486,
+          "endMs": 970.6999998092651,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 182.39999961853027,
+          "endMs": 768.0999994277954,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 182.39999961853027,
+          "endMs": 888.3000001907349,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 182.5,
+          "endMs": 835.6999998092651,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 182.5,
+          "endMs": 843,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 183.39999961853027,
+          "endMs": 603.5999994277954,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 183.5,
+          "endMs": 534.8000001907349,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 183.5,
+          "endMs": 557.3000001907349,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 183.5,
+          "endMs": 573.0999994277954,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 183.5,
+          "endMs": 866.1999998092651,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 614.5,
+          "endMs": 1075.8999996185303,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 619.8999996185303,
+          "endMs": 1196.0999994277954,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 620,
+          "endMs": 1367.8999996185303,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 651.8000001907349,
+          "endMs": 1382.8000001907349,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 668.3000001907349,
+          "endMs": 1390.3999996185303,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 692.6999998092651,
+          "endMs": 1413.5999994277954,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 692.8000001907349,
+          "endMs": 1330.3000001907349,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 693.5999994277954,
+          "endMs": 1376,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 693.5999994277954,
+          "endMs": 1487.1999998092651,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 693.5999994277954,
+          "endMs": 1525.3000001907349,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 694.1999998092651,
+          "endMs": 1255.3999996185303,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 721,
+          "endMs": 1151,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1139.5,
+          "endMs": 1578.6999998092651,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1404.0999994277954,
+          "endMs": 1563.5,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 1898.3999996185303,
+      "editAutomationElapsedMs": 134.0999994277954,
+      "wireBodyBytesToRates": 178892,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 4,
+      "interfaceReadyMs": 1708,
+      "ratesReadyMs": 2471.3999996185303,
+      "lcpMs": 676,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 676,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 180.19999980926514,
+          "endMs": 340.0999994277954,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 181,
+          "endMs": 505,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 181.0999994277954,
+          "endMs": 594.6999998092651,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 181.69999980926514,
+          "endMs": 363.5999994277954,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 181.80000019073486,
+          "endMs": 399.19999980926514,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 181.89999961853027,
+          "endMs": 663.1999998092651,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 181.89999961853027,
+          "endMs": 692.5999994277954,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 182.5,
+          "endMs": 699.6999998092651,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 182.5,
+          "endMs": 1127.0999994277954,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 182.5999994277954,
+          "endMs": 789.5,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 182.5999994277954,
+          "endMs": 850.6999998092651,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 182.5999994277954,
+          "endMs": 1134.6999998092651,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 182.5999994277954,
+          "endMs": 1338,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 182.69999980926514,
+          "endMs": 549.0999994277954,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 183.5,
+          "endMs": 520.5,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 183.69999980926514,
+          "endMs": 543.0999994277954,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 183.69999980926514,
+          "endMs": 565.1999998092651,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 184.19999980926514,
+          "endMs": 1322.5,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 574.5999994277954,
+          "endMs": 1405.1999998092651,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 578.8000001907349,
+          "endMs": 1247.1999998092651,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 578.8000001907349,
+          "endMs": 1299.5,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 610.5,
+          "endMs": 1329.8999996185303,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 631.3999996185303,
+          "endMs": 1353.3000001907349,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 654.5,
+          "endMs": 1509.6999998092651,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 655.3999996185303,
+          "endMs": 1479.5999994277954,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 655.5999994277954,
+          "endMs": 1494.3999996185303,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 655.5999994277954,
+          "endMs": 1562.8999996185303,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 655.6999998092651,
+          "endMs": 1614.6999998092651,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 656.3999996185303,
+          "endMs": 1487.3999996185303,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 700,
+          "endMs": 1456.8000001907349,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1454.8999996185303,
+          "endMs": 1638,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1505.8999996185303,
+          "endMs": 1668.1999998092651,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1523,
+          "endMs": 1674.1999998092651,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1524.5,
+          "endMs": 2131.800000190735,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1540.1999998092651,
+          "endMs": 2290.199999809265,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1680.8000001907349,
+          "endMs": 1677.8999996185303,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2642.199999809265,
+      "editAutomationElapsedMs": 146.69999980926514,
+      "wireBodyBytesToRates": 295047,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "after",
+      "run": 4,
+      "interfaceReadyMs": 1458.1999998092651,
+      "ratesReadyMs": 2057.5999994277954,
+      "lcpMs": 704,
+      "layoutShift": 0.00003183087594359101,
+      "fcpMs": 704,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 190.29999923706055,
+          "endMs": 346.69999980926514,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 191.19999980926514,
+          "endMs": 512.5,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 191.29999923706055,
+          "endMs": 370.0999994277954,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 191.29999923706055,
+          "endMs": 603.2999992370605,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 192.0999994277954,
+          "endMs": 407.19999980926514,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 192.79999923706055,
+          "endMs": 669.1999998092651,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 192.89999961853027,
+          "endMs": 676.6999998092651,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 193.19999980926514,
+          "endMs": 711.3999996185303,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 193.29999923706055,
+          "endMs": 1022.2999992370605,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 193.39999961853027,
+          "endMs": 887.5,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 194.0999994277954,
+          "endMs": 798.0999994277954,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 194.0999994277954,
+          "endMs": 880.1999998092651,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 194.0999994277954,
+          "endMs": 903.0999994277954,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 194.69999980926514,
+          "endMs": 558,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 195.89999961853027,
+          "endMs": 520.1999998092651,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 196.5,
+          "endMs": 543.5,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 196.5999994277954,
+          "endMs": 572.5999994277954,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 196.5999994277954,
+          "endMs": 1089.6999998092651,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 581.3999996185303,
+          "endMs": 1202.1999998092651,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 586.7999992370605,
+          "endMs": 1172.5,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 586.7999992370605,
+          "endMs": 1314.6999998092651,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 620.5,
+          "endMs": 1389.5999994277954,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 645.0999994277954,
+          "endMs": 1382.0999994277954,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 675.8999996185303,
+          "endMs": 1345.7999992370605,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 676.5,
+          "endMs": 1376,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 677,
+          "endMs": 1562.6999998092651,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 677.0999994277954,
+          "endMs": 1547.5999994277954,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 677.0999994277954,
+          "endMs": 1683.0999994277954,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 677.8999996185303,
+          "endMs": 1518,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 717.5999994277954,
+          "endMs": 1270.5999994277954,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1151.1999998092651,
+          "endMs": 1743.2999992370605,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1153.6999998092651,
+          "endMs": 1578.3999996185303,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1154.8999996185303,
+          "endMs": 1848,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1173.2999992370605,
+          "endMs": 1898.8999996185303,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1293.5,
+          "endMs": 1839.5999994277954,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2307.8999996185303,
+      "editAutomationElapsedMs": 209.30000019073486,
+      "wireBodyBytesToRates": 254810,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 4,
+      "interfaceReadyMs": 1460.9000005722046,
+      "ratesReadyMs": 2670,
+      "lcpMs": 756,
+      "layoutShift": 0.00014258241411140466,
+      "fcpMs": 756,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 185.60000038146973,
+          "endMs": 355.20000076293945,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 186.4000005722046,
+          "endMs": 475.5,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 187.80000019073486,
+          "endMs": 565,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 188,
+          "endMs": 371,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 188.70000076293945,
+          "endMs": 385,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 188.70000076293945,
+          "endMs": 408.20000076293945,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 188.80000019073486,
+          "endMs": 632.6000003814697,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 189.4000005722046,
+          "endMs": 699.9000005722046,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 189.4000005722046,
+          "endMs": 970.7000007629395,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 189.5,
+          "endMs": 782.7000007629395,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 189.5,
+          "endMs": 834.5,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 189.5,
+          "endMs": 895.8000001907349,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 189.60000038146973,
+          "endMs": 610.9000005722046,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 189.60000038146973,
+          "endMs": 842.8000001907349,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 190.60000038146973,
+          "endMs": 543.3000001907349,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 190.60000038146973,
+          "endMs": 557.8000001907349,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 190.70000076293945,
+          "endMs": 581.5,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 190.80000019073486,
+          "endMs": 866.3000001907349,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 623.7000007629395,
+          "endMs": 1083.8000001907349,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 628,
+          "endMs": 1226,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 628.7000007629395,
+          "endMs": 1375.8000001907349,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 671.1000003814697,
+          "endMs": 1382.6000003814697,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 700.3000001907349,
+          "endMs": 1390,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 732.5,
+          "endMs": 1547.3000001907349,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 733.6000003814697,
+          "endMs": 1262.6000003814697,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 734.6000003814697,
+          "endMs": 1511,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 734.6000003814697,
+          "endMs": 1562.6000003814697,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 734.7000007629395,
+          "endMs": 1578.6000003814697,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 735.3000001907349,
+          "endMs": 1338,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 771.9000005722046,
+          "endMs": 1158,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1125.4000005722046,
+          "endMs": 1682.7000007629395,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1125.5,
+          "endMs": 1900,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1128.2000007629395,
+          "endMs": 1720.8000001907349,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1129.8000001907349,
+          "endMs": 1832.9000005722046,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1150.7000007629395,
+          "endMs": 1914.2000007629395,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1292.6000003814697,
+          "endMs": 1742.4000005722046,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1294.2000007629395,
+          "endMs": 2304.800000190735,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1296.4000005722046,
+          "endMs": 2462.2000007629395,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1750.5,
+          "endMs": 1747.3000001907349,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1929.8000001907349,
+          "endMs": 2095.9000005722046,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2880.300000190735,
+      "editAutomationElapsedMs": 184.0999994277954,
+      "wireBodyBytesToRates": 371206,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 5,
+      "interfaceReadyMs": 1512.1000003814697,
+      "ratesReadyMs": 2447.800000190735,
+      "lcpMs": 692,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 692,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 180.80000019073486,
+          "endMs": 339.30000019073486,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 181.9000005722046,
+          "endMs": 505.19999980926514,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 181.9000005722046,
+          "endMs": 594.8000001907349,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 182,
+          "endMs": 355.5,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 182.60000038146973,
+          "endMs": 400.19999980926514,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 182.69999980926514,
+          "endMs": 661.5,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 182.69999980926514,
+          "endMs": 676.1999998092651,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 182.69999980926514,
+          "endMs": 705,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 183.4000005722046,
+          "endMs": 872.4000005722046,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 183.4000005722046,
+          "endMs": 1075.1999998092651,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 183.5,
+          "endMs": 783,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 184.5,
+          "endMs": 894.6999998092651,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 184.5,
+          "endMs": 1127.9000005722046,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 184.60000038146973,
+          "endMs": 550,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 184.69999980926514,
+          "endMs": 519.8000001907349,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 185.69999980926514,
+          "endMs": 534.6000003814697,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 185.69999980926514,
+          "endMs": 564.3000001907349,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 186.30000019073486,
+          "endMs": 1254.6999998092651,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 573.9000005722046,
+          "endMs": 1308,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 579.8000001907349,
+          "endMs": 1217.9000005722046,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 579.9000005722046,
+          "endMs": 1292.8000001907349,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 615.5,
+          "endMs": 1336.8000001907349,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 641.8000001907349,
+          "endMs": 1358.6999998092651,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 671.8000001907349,
+          "endMs": 1411.6000003814697,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 671.9000005722046,
+          "endMs": 1464.1999998092651,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 672,
+          "endMs": 1532.6000003814697,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 672.6999998092651,
+          "endMs": 1516.3000001907349,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 673,
+          "endMs": 1569.1000003814697,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 673.3000001907349,
+          "endMs": 1494.1999998092651,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 707,
+          "endMs": 1374.1999998092651,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1262.6000003814697,
+          "endMs": 1449,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1353.5,
+          "endMs": 1607,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1354.8000001907349,
+          "endMs": 2080.1000003814697,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1357.1999998092651,
+          "endMs": 2237.1000003814697,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1383.1000003814697,
+          "endMs": 1682.4000005722046,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1614,
+          "endMs": 1611.1999998092651,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 2655.699999809265,
+      "editAutomationElapsedMs": 180.5,
+      "wireBodyBytesToRates": 295047,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "after",
+      "run": 5,
+      "interfaceReadyMs": 1434.1999998092651,
+      "ratesReadyMs": 1756.0999994277954,
+      "lcpMs": 704,
+      "layoutShift": 0.00022272692978651966,
+      "fcpMs": 704,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 185,
+          "endMs": 348.19999980926514,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 185.80000019073486,
+          "endMs": 504.5,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 185.89999961853027,
+          "endMs": 362.8999996185303,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 185.89999961853027,
+          "endMs": 602.0999994277954,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 186.69999980926514,
+          "endMs": 579.5,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 186.69999980926514,
+          "endMs": 662.8999996185303,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 186.80000019073486,
+          "endMs": 684.5999994277954,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 187.19999980926514,
+          "endMs": 699.8999996185303,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 187.19999980926514,
+          "endMs": 1000,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 187.5999994277954,
+          "endMs": 797.8999996185303,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 187.5999994277954,
+          "endMs": 879.5,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 188.5999994277954,
+          "endMs": 902.8999996185303,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 188.69999980926514,
+          "endMs": 895.5999994277954,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 189.69999980926514,
+          "endMs": 549.8999996185303,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 189.80000019073486,
+          "endMs": 384.80000019073486,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 189.80000019073486,
+          "endMs": 527.5,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 190.39999961853027,
+          "endMs": 542.5999994277954,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 190.39999961853027,
+          "endMs": 1091,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 563.8000001907349,
+          "endMs": 1187.8999996185303,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 569.3000001907349,
+          "endMs": 1164.3999996185303,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 569.5,
+          "endMs": 1293.3000001907349,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 629.0999994277954,
+          "endMs": 1383.1999998092651,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 655.3000001907349,
+          "endMs": 1374.8999996185303,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 684.3999996185303,
+          "endMs": 1449.8999996185303,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 685.3000001907349,
+          "endMs": 1337.5,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 685.5,
+          "endMs": 1494.5999994277954,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 686.3000001907349,
+          "endMs": 1427.3999996185303,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 686.3000001907349,
+          "endMs": 1517.6999998092651,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 686.5999994277954,
+          "endMs": 1360.8999996185303,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 721.8000001907349,
+          "endMs": 1270.8000001907349,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1268.3000001907349,
+          "endMs": 1577.5,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1403.5,
+          "endMs": 1562.3999996185303,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "pocket",
+      "editConfirmedMs": 1937.1999998092651,
+      "editAutomationElapsedMs": 157.19999980926514,
+      "wireBodyBytesToRates": 178892,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": []
+    },
+    {
+      "build": "before",
+      "run": 5,
+      "interfaceReadyMs": 1611.2000007629395,
+      "ratesReadyMs": 2782.9000005722046,
+      "lcpMs": 688,
+      "layoutShift": 0.16624941902956772,
+      "fcpMs": 688,
+      "documentBytes": {
+        "wireBodyBytes": 3054,
+        "decodedBytes": 24794,
+        "transferBytes": 3354
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 182.70000076293945,
+          "endMs": 346.20000076293945,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 183.30000019073486,
+          "endMs": 503.4000005722046,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 183.4000005722046,
+          "endMs": 601.8000001907349,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 183.9000005722046,
+          "endMs": 368.80000019073486,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 184.20000076293945,
+          "endMs": 577.6000003814697,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 184.4000005722046,
+          "endMs": 660,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 184.4000005722046,
+          "endMs": 675.7000007629395,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 185.20000076293945,
+          "endMs": 713.1000003814697,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 185.5,
+          "endMs": 1110,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 185.60000038146973,
+          "endMs": 908.5,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 185.70000076293945,
+          "endMs": 796.1000003814697,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 185.70000076293945,
+          "endMs": 877.6000003814697,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 186.60000038146973,
+          "endMs": 1148.9000005722046,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 186.70000076293945,
+          "endMs": 384.1000003814697,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 186.70000076293945,
+          "endMs": 518.1000003814697,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 186.70000076293945,
+          "endMs": 547.6000003814697,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 187.60000038146973,
+          "endMs": 541,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 188,
+          "endMs": 1290.9000005722046,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 560.9000005722046,
+          "endMs": 1328,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 568.6000003814697,
+          "endMs": 1230.3000001907349,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 569.3000001907349,
+          "endMs": 1304.8000001907349,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 607.8000001907349,
+          "endMs": 1358.6000003814697,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 632,
+          "endMs": 1373.4000005722046,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 663.8000001907349,
+          "endMs": 1447.4000005722046,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 664.2000007629395,
+          "endMs": 1463.3000001907349,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 664.3000001907349,
+          "endMs": 1514.9000005722046,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 664.3000001907349,
+          "endMs": 1635.6000003814697,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 664.4000005722046,
+          "endMs": 1680,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 665.2000007629395,
+          "endMs": 1530.2000007629395,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 707.5,
+          "endMs": 1388.4000005722046,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1311.4000005722046,
+          "endMs": 1486,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1312.2000007629395,
+          "endMs": 1868.7000007629395,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1315.2000007629395,
+          "endMs": 1658.8000001907349,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1317.7000007629395,
+          "endMs": 2002.5,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1341,
+          "endMs": 2167.1000003814697,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1445.9000005722046,
+          "endMs": 1703.4000005722046,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1447,
+          "endMs": 2453,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1453.6000003814697,
+          "endMs": 2588.2000007629395,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1709.3000001907349,
+          "endMs": 1706.8000001907349,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 2183.5,
+          "endMs": 2356.2000007629395,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2973.4000005722046,
+      "editAutomationElapsedMs": 165.4000005722046,
+      "wireBodyBytesToRates": 371206,
+      "scriptWireBytesToRates": 78021,
+      "styleWireBytesToRates": 11799,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 15,
+      "errors": []
+    },
+    {
+      "build": "after",
+      "run": 5,
+      "interfaceReadyMs": 1747.8999996185303,
+      "ratesReadyMs": 2071.8999996185303,
+      "lcpMs": 660,
+      "layoutShift": 0.1661386674913999,
+      "fcpMs": 660,
+      "documentBytes": {
+        "wireBodyBytes": 3052,
+        "decodedBytes": 24793,
+        "transferBytes": 3352
+      },
+      "resources": [
+        {
+          "path": "/_app/immutable/entry/start.DFAwDv_M.js",
+          "startMs": 178.5,
+          "endMs": 339.30000019073486,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/DEO8kPW7.js",
+          "startMs": 179.69999980926514,
+          "endMs": 496.30000019073486,
+          "wireBodyBytes": 10027,
+          "decodedBytes": 28901,
+          "transferBytes": 10327
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 179.69999980926514,
+          "endMs": 541.8999996185303,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 179.69999980926514,
+          "endMs": 593.6999998092651,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/entry/app.CChA1--b.js",
+          "startMs": 179.80000019073486,
+          "endMs": 564.1000003814697,
+          "wireBodyBytes": 1292,
+          "decodedBytes": 3244,
+          "transferBytes": 1592
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 180.5,
+          "endMs": 653.8000001907349,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 180.5,
+          "endMs": 685.1000003814697,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 181,
+          "endMs": 691.8999996185303,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/nodes/2.Cb7JJja8.js",
+          "startMs": 181.10000038146973,
+          "endMs": 1066,
+          "wireBodyBytes": 25135,
+          "decodedBytes": 88262,
+          "transferBytes": 25435
+        },
+        {
+          "path": "/_app/immutable/chunks/CnavuW3j.js",
+          "startMs": 181.19999980926514,
+          "endMs": 886.3000001907349,
+          "wireBodyBytes": 11106,
+          "decodedBytes": 32386,
+          "transferBytes": 11406
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 181.60000038146973,
+          "endMs": 789.3000001907349,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 181.60000038146973,
+          "endMs": 1149.8000001907349,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/BrsH6s6b.js",
+          "startMs": 181.60000038146973,
+          "endMs": 1283.8999996185303,
+          "wireBodyBytes": 1934,
+          "decodedBytes": 5022,
+          "transferBytes": 2234
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.piE2H2HJ.css",
+          "startMs": 182.10000038146973,
+          "endMs": 534.6000003814697,
+          "wireBodyBytes": 10359,
+          "decodedBytes": 50810,
+          "transferBytes": 10659
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 182.19999980926514,
+          "endMs": 369,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 182.19999980926514,
+          "endMs": 376.80000019073486,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 182.60000038146973,
+          "endMs": 512.1999998092651,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 182.80000019073486,
+          "endMs": 1328.3999996185303,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 545.6999998092651,
+          "endMs": 1380.8999996185303,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 551,
+          "endMs": 1223.8000001907349,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 551.3000001907349,
+          "endMs": 1305.6999998092651,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 586.8000001907349,
+          "endMs": 1322.5,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 609.8000001907349,
+          "endMs": 1343.6999998092651,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 642,
+          "endMs": 1502.3999996185303,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 642.1000003814697,
+          "endMs": 1464.8000001907349,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 642.8000001907349,
+          "endMs": 1538.5,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 642.8999996185303,
+          "endMs": 1486.5,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 643,
+          "endMs": 1598.8000001907349,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 643.3000001907349,
+          "endMs": 1479.3999996185303,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.Kmcg0TrN.js",
+          "startMs": 693.5,
+          "endMs": 1442.5,
+          "wireBodyBytes": 309,
+          "decodedBytes": 578,
+          "transferBytes": 609
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1408.5,
+          "endMs": 1620.8999996185303,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1412,
+          "endMs": 1636.3000001907349,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1413.8999996185303,
+          "endMs": 2049.300000190735,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1434.1999998092651,
+          "endMs": 2070.6000003814697,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1584.3000001907349,
+          "endMs": 1861,
+          "wireBodyBytes": 8439,
+          "decodedBytes": 72172,
+          "transferBytes": 8739
+        }
+      ],
+      "theme": "signal",
+      "editConfirmedMs": 2305.199999809265,
+      "editAutomationElapsedMs": 182.69999980926514,
+      "wireBodyBytesToRates": 254810,
+      "scriptWireBytesToRates": 74984,
+      "styleWireBytesToRates": 11942,
+      "indicesDataRequestsBeforeRates": 0,
+      "compressedScriptResponses": 14,
+      "errors": []
+    }
+  ]
+}

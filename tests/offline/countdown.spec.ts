@@ -1,0 +1,36 @@
+import { expect, test } from '../fixtures/existing-device.ts';
+import { pocketAssets } from '../../src/lib/domain/catalog.ts';
+import { fixtureSnapshot } from '../fixtures/pocket.ts';
+
+test('the default rail can switch to the uncached-in-memory dot component offline and remember it after reopening', async ({ page, context }) => {
+  const snapshot = { ...fixtureSnapshot, dataKind: 'market', generatedAt: new Date().toISOString() };
+  await page.route('**/api/rates/bootstrap', route => route.fulfill({ json: { schemaVersion: 1, catalog: pocketAssets, snapshot } }));
+  await page.route('**/api/rates/archive?*', route => route.fulfill({ status: 503, json: {} }));
+  await page.goto('/');
+  await expect(page.getByRole('textbox', { name: 'USD amount', exact: true })).toHaveValue('125.00');
+  await expect(page.locator('.refresh-countdown')).toHaveAttribute('data-style', 'rail');
+  await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+  await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
+  await page.waitForTimeout(800);
+  await page.unrouteAll();
+  await page.addInitScript(() => Object.defineProperty(navigator, 'onLine', { get: () => false }));
+  await context.setOffline(true);
+  await page.reload();
+  await page.getByRole('button', { name: 'Switch to Signal appearance' }).click();
+  await page.getByRole('button', { name: 'Menu', exact: true }).click();
+  await page.getByRole('button', { name: 'Preferences', exact: true }).click();
+  await page.getByLabel('Countdown animation').selectOption('dots');
+  await page.getByRole('button', { name: 'Save preferences' }).click();
+  await expect(page.locator('.dot-animation')).toBeVisible();
+  await expect(page.locator('.refresh-countdown')).toHaveAttribute('data-state', 'offline');
+  await page.reload();
+  await expect(page.locator('.refresh-countdown')).toHaveAttribute('data-style', 'dots');
+  await expect(page.locator('.dot-animation')).toBeVisible();
+  await expect(page.locator('body')).toHaveAttribute('data-design', 'signal');
+  await page.getByRole('button', { name: 'Rate status', exact: true }).click();
+  await expect(page.locator('#rate-status .rate-connection')).toHaveText('Offline · saved rates');
+  await expect(page.locator('[data-warning-code="USD"] time')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await page.getByRole('textbox', { name: 'GBP amount', exact: true }).fill('8');
+  await expect(page.getByRole('textbox', { name: 'USD amount', exact: true })).toHaveValue('10.00');
+});

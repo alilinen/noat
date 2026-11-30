@@ -1,0 +1,63 @@
+import { expect, test } from '../fixtures/existing-device.ts';
+import { pocketAssets } from '../../src/lib/domain/catalog.ts';
+import { fixtureSnapshot } from '../fixtures/pocket.ts';
+import { populatedPreviews } from '../fixtures/history.ts';
+
+for (const theme of ['pocket', 'signal']) for (const width of [390, 1000]) test(`${theme} ${width}: hold to reorder, persist order and configure display`, async ({ page }, testInfo) => {
+  await page.setViewportSize({ width, height: 900 });
+  await page.addInitScript(theme => { if (!localStorage.getItem('noat-device')) localStorage.setItem('noat-demo-device', JSON.stringify({ theme })); }, theme);
+  await page.route('**/api/**', route => route.fulfill({ status: 503, json: {} }));
+  await page.routeWebSocket('**/api/rates/stream', socket => socket.close());
+  await page.route('**/api/rates/bootstrap', route => route.fulfill({ status: 404, json: {} }));
+  await page.route('**/api/rates/archive?*', route => route.fulfill({ status: 503, json: {} }));
+  await page.route('**/api/catalog', route => route.fulfill({ json: { schemaVersion: 1, assets: pocketAssets } }));
+  await page.route('**/api/rates/latest', route => route.fulfill({ json: fixtureSnapshot }));
+  await page.route('**/api/rates/previews?*', route => {
+    const params = new URL(route.request().url()).searchParams;
+    const data = populatedPreviews(params.get('symbols')!.split(','), params.get('base')!);
+    const range = params.get('range') ?? '7D';
+    return route.fulfill({ json: { ...data, range, series: Object.fromEntries(Object.entries(data.series).map(([code, entry]) => [code, { ...entry, requested: { ...entry.requested, group: range === '5Y' ? 'week' : 'day' }, series: { ...entry.series, range } }])) } });
+  });
+  await page.goto('/');
+  await expect(page.locator('.startup-screen')).toHaveCount(0);
+  const order = () => page.locator('#watchlist .currency-item').evaluateAll(items => items.map(item => (item as HTMLElement).dataset.code));
+  // The identity is the safe hold area, away from editable amounts and buttons.
+  const source = await page.locator('#watchlist [data-code="USD"]').boundingBox();
+  const target = await page.locator('#watchlist [data-code="JPY"]').boundingBox();
+  const touch = width === 390 ? await page.context().newCDPSession(page) : null;
+  if (touch) await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: source!.x + 24, y: source!.y + 30 }] });
+  else { await page.mouse.move(source!.x + 24, source!.y + 30); await page.mouse.down(); }
+  await page.waitForTimeout(480);
+  await expect(page.locator('.reorder-ghost')).toBeVisible();
+  await expect(page.locator('#watchlist')).toHaveClass(/reordering/);
+  if (touch) await touch.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: target!.x + target!.width / 2, y: target!.y + target!.height / 2 }] });
+  else await page.mouse.move(target!.x + target!.width / 2, target!.y + target!.height / 2, { steps: 8 });
+  await expect.poll(order).toEqual(['EUR', 'JPY', 'USD', 'CAD', 'AUD']);
+  const lifted = await page.locator('.reorder-ghost').boundingBox();
+  expect(lifted!.x).toBeGreaterThanOrEqual(0);
+  expect(lifted!.x + lifted!.width).toBeLessThanOrEqual(width);
+  await page.screenshot({ path: testInfo.outputPath('drag.png') });
+  if (touch) await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); else await page.mouse.up();
+  await expect(page.locator('.reorder-ghost')).toHaveCount(0);
+  const swipeRow = await page.locator('#watchlist [data-code="EUR"]').boundingBox();
+  await page.mouse.move(swipeRow!.x + 25, swipeRow!.y + 25); await page.mouse.down();
+  await page.mouse.move(swipeRow!.x + 140, swipeRow!.y + 25, { steps: 6 }); await page.mouse.up();
+  await expect(page.locator('#watchlist [data-code="EUR"]')).toHaveClass(/options-open/);
+  await page.getByRole('button', { name: 'Close options for EUR', exact: true }).click();
+  await page.getByRole('button', { name: 'Menu', exact: true }).click();
+  await page.getByRole('button', { name: 'Preferences', exact: true }).click();
+  await expect(page.getByLabel('Decimal places', { exact: true })).toHaveCSS('background-position', 'calc(100% - 12px) 50%');
+  await page.getByLabel('Decimal places', { exact: true }).selectOption('4');
+  await page.getByLabel('Preview chart', { exact: true }).selectOption('5Y');
+  await page.screenshot({ path: testInfo.outputPath('preferences.png') });
+  await page.getByRole('button', { name: 'Save preferences', exact: true }).click();
+  await expect(page.getByRole('textbox', { name: 'USD amount', exact: true })).toHaveValue('125.0000');
+  await expect(page.getByRole('button', { name: 'Chart for USD', exact: true })).toHaveAttribute('data-range', '5Y');
+  await page.getByRole('button', { name: 'Chart for USD', exact: true }).click();
+  await expect(page.getByRole('button', { name: '5Y', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'Close chart', exact: true }).click();
+  await page.reload();
+  await expect.poll(order).toEqual(['EUR', 'JPY', 'USD', 'CAD', 'AUD']);
+  await expect(page.getByRole('textbox', { name: 'USD amount', exact: true })).toHaveValue('125.0000');
+  await expect(page.getByRole('button', { name: 'Chart for USD', exact: true })).toHaveAttribute('data-range', '5Y');
+});

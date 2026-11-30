@@ -1,0 +1,1773 @@
+{
+  "date": "2026-11-27",
+  "sourceCommit": "b5362ef44eafd9f04a11ac33364bb807f445eb8c",
+  "release": "0.1.1",
+  "build": "Fresh production build from an isolated copy of tracked release files; Node adapter, ingestion disabled; frozen public SQLite copy.",
+  "browser": "149.0.7827.54",
+  "settings": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "deviceScaleFactor": 3,
+    "cpuSlowdown": 4,
+    "latencyMs": 150,
+    "downloadBitsPerSecond": 1600000,
+    "uploadBitsPerSecond": 750000,
+    "appearances": [
+      "pocket",
+      "signal"
+    ],
+    "runs": 5
+  },
+  "snapshot": {
+    "revision": 4764,
+    "generatedAt": "2026-11-27T13:57:47.586Z",
+    "currencies": 189
+  },
+  "converter": {
+    "pocket": {
+      "fcpMs": {
+        "median": 660,
+        "min": 588,
+        "max": 792
+      },
+      "interfaceReadyMs": {
+        "median": 1641.8,
+        "min": 1399.5,
+        "max": 1661.2
+      },
+      "ratesReadyMs": {
+        "median": 2453.5,
+        "min": 2432.1,
+        "max": 2618.3
+      },
+      "scriptWireBytesToRates": {
+        "median": 78021,
+        "min": 78021,
+        "max": 78021
+      },
+      "styleWireBytesToRates": {
+        "median": 11799,
+        "min": 11799,
+        "max": 11799
+      },
+      "wireBodyBytesToRates": {
+        "median": 295047,
+        "min": 295047,
+        "max": 295047
+      },
+      "layoutShift": {
+        "median": 0.001,
+        "min": 0.001,
+        "max": 0.002
+      },
+      "cachedOfflineReadyMs": 635.6999998092651,
+      "offlineCache": {
+        "names": [
+          "workbox-precache-v2-http://127.0.0.1:14224/"
+        ],
+        "entries": 229,
+        "decodedBytes": 2622135,
+        "inspectedAtMs": 3385.4000005722046
+      },
+      "resourcesFirstVisit": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 219.30000019073486,
+          "endMs": 382.80000019073486,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 220.9000005722046,
+          "endMs": 548.3000001907349,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 221.5,
+          "endMs": 638.6000003814697,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 222.5,
+          "endMs": 405.4000005722046,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 222.60000038146973,
+          "endMs": 442.9000005722046,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 223.10000038146973,
+          "endMs": 705.4000005722046,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 223.10000038146973,
+          "endMs": 713.7000007629395,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 223.10000038146973,
+          "endMs": 734.6000003814697,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 223.80000019073486,
+          "endMs": 950.1000003814697,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 223.80000019073486,
+          "endMs": 990.4000005722046,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 224.4000005722046,
+          "endMs": 834.6000003814697,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 224.4000005722046,
+          "endMs": 950.4000005722046,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 225,
+          "endMs": 592.8000001907349,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 225,
+          "endMs": 914.9000005722046,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 225.60000038146973,
+          "endMs": 556,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 225.60000038146973,
+          "endMs": 578.1000003814697,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 226.4000005722046,
+          "endMs": 609.6000003814697,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 226.60000038146973,
+          "endMs": 922.7000007629395,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 646.9000005722046,
+          "endMs": 1134.7000007629395,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 659.7000007629395,
+          "endMs": 1139.5,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 659.7000007629395,
+          "endMs": 1402.2000007629395,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 702.1000003814697,
+          "endMs": 1426.2000007629395,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 724.5,
+          "endMs": 1434.5,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 771.2000007629395,
+          "endMs": 1517,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 771.3000001907349,
+          "endMs": 1479.1000003814697,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 771.3000001907349,
+          "endMs": 1487.2000007629395,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 771.4000005722046,
+          "endMs": 1351.8000001907349,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 772,
+          "endMs": 1313.7000007629395,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 772.2000007629395,
+          "endMs": 1320.7000007629395,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 825,
+          "endMs": 1172.1000003814697,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1156.2000007629395,
+          "endMs": 1822.1000003814697,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1233.9000005722046,
+          "endMs": 1830.3000001907349,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1236.3000001907349,
+          "endMs": 2326.800000190735,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1238.2000007629395,
+          "endMs": 2454,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 1452.5,
+          "endMs": 1852.4000005722046,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1840.1000003814697,
+          "endMs": 1835.9000005722046,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        }
+      ],
+      "longTasksTotalMs": {
+        "median": 358,
+        "min": 341,
+        "max": 545
+      }
+    },
+    "signal": {
+      "fcpMs": {
+        "median": 660,
+        "min": 592,
+        "max": 696
+      },
+      "interfaceReadyMs": {
+        "median": 1750.2,
+        "min": 1711,
+        "max": 1786.4
+      },
+      "ratesReadyMs": {
+        "median": 2834.9,
+        "min": 2821.9,
+        "max": 2882.3
+      },
+      "scriptWireBytesToRates": {
+        "median": 78021,
+        "min": 78021,
+        "max": 78021
+      },
+      "styleWireBytesToRates": {
+        "median": 11799,
+        "min": 11799,
+        "max": 11799
+      },
+      "wireBodyBytesToRates": {
+        "median": 371206,
+        "min": 371206,
+        "max": 371206
+      },
+      "layoutShift": {
+        "median": 0.167,
+        "min": 0.167,
+        "max": 0.167
+      },
+      "cachedOfflineReadyMs": 657.8000001907349,
+      "offlineCache": {
+        "names": [
+          "workbox-precache-v2-http://127.0.0.1:14224/"
+        ],
+        "entries": 229,
+        "decodedBytes": 2622135,
+        "inspectedAtMs": 3517.8999996185303
+      },
+      "resourcesFirstVisit": [
+        {
+          "path": "/_app/immutable/entry/start.DUmXi_GZ.js",
+          "startMs": 177.69999980926514,
+          "endMs": 340.0999994277954,
+          "wireBodyBytes": 64,
+          "decodedBytes": 60,
+          "transferBytes": 364
+        },
+        {
+          "path": "/_app/immutable/chunks/Mvtva8wq.js",
+          "startMs": 177.79999923706055,
+          "endMs": 499.69999980926514,
+          "wireBodyBytes": 10026,
+          "decodedBytes": 28905,
+          "transferBytes": 10326
+        },
+        {
+          "path": "/_app/immutable/chunks/DK3Fl9T5.js",
+          "startMs": 177.89999961853027,
+          "endMs": 544,
+          "wireBodyBytes": 116,
+          "decodedBytes": 158,
+          "transferBytes": 416
+        },
+        {
+          "path": "/_app/immutable/chunks/CGp5mrVn.js",
+          "startMs": 177.89999961853027,
+          "endMs": 595.0999994277954,
+          "wireBodyBytes": 18338,
+          "decodedBytes": 52881,
+          "transferBytes": 18638
+        },
+        {
+          "path": "/_app/immutable/entry/app.BDsdQ-RY.js",
+          "startMs": 178.89999961853027,
+          "endMs": 574.0999994277954,
+          "wireBodyBytes": 1293,
+          "decodedBytes": 3244,
+          "transferBytes": 1593
+        },
+        {
+          "path": "/_app/immutable/chunks/xihTtKlq.js",
+          "startMs": 178.89999961853027,
+          "endMs": 654.5999994277954,
+          "wireBodyBytes": 69,
+          "decodedBytes": 65,
+          "transferBytes": 369
+        },
+        {
+          "path": "/_app/immutable/chunks/DclECHGd.js",
+          "startMs": 179,
+          "endMs": 686.8999996185303,
+          "wireBodyBytes": 714,
+          "decodedBytes": 1630,
+          "transferBytes": 1014
+        },
+        {
+          "path": "/_app/immutable/nodes/0.Btw-QnVO.js",
+          "startMs": 179.39999961853027,
+          "endMs": 693.3999996185303,
+          "wireBodyBytes": 129,
+          "decodedBytes": 176,
+          "transferBytes": 429
+        },
+        {
+          "path": "/_app/immutable/chunks/BxgYnf8l.js",
+          "startMs": 179.39999961853027,
+          "endMs": 791.3999996185303,
+          "wireBodyBytes": 2669,
+          "decodedBytes": 7167,
+          "transferBytes": 2969
+        },
+        {
+          "path": "/_app/immutable/chunks/oeOW7NFs.js",
+          "startMs": 179.39999961853027,
+          "endMs": 890.1999998092651,
+          "wireBodyBytes": 10288,
+          "decodedBytes": 29661,
+          "transferBytes": 10588
+        },
+        {
+          "path": "/_app/immutable/nodes/2.pcqTwnQv.js",
+          "startMs": 179.39999961853027,
+          "endMs": 1069.5,
+          "wireBodyBytes": 25026,
+          "decodedBytes": 87533,
+          "transferBytes": 25326
+        },
+        {
+          "path": "/_app/immutable/chunks/BMtSIkTi.js",
+          "startMs": 179.5,
+          "endMs": 1158,
+          "wireBodyBytes": 3082,
+          "decodedBytes": 9800,
+          "transferBytes": 3382
+        },
+        {
+          "path": "/_app/immutable/chunks/HexsLFGY.js",
+          "startMs": 179.5,
+          "endMs": 1286.5999994277954,
+          "wireBodyBytes": 1932,
+          "decodedBytes": 5022,
+          "transferBytes": 2232
+        },
+        {
+          "path": "/_app/immutable/assets/pocket.DDUjzQTx.css",
+          "startMs": 180.29999923706055,
+          "endMs": 536.5999994277954,
+          "wireBodyBytes": 10216,
+          "decodedBytes": 49878,
+          "transferBytes": 10516
+        },
+        {
+          "path": "/_app/immutable/assets/2.Byio2eNk.css",
+          "startMs": 180.39999961853027,
+          "endMs": 370,
+          "wireBodyBytes": 514,
+          "decodedBytes": 1593,
+          "transferBytes": 814
+        },
+        {
+          "path": "/_app/immutable/assets/DotRefresh.GIGQ_unO.css",
+          "startMs": 180.39999961853027,
+          "endMs": 378.79999923706055,
+          "wireBodyBytes": 156,
+          "decodedBytes": 288,
+          "transferBytes": 456
+        },
+        {
+          "path": "/_app/immutable/assets/panels.3NRHNH3H.css",
+          "startMs": 180.39999961853027,
+          "endMs": 512.5999994277954,
+          "wireBodyBytes": 913,
+          "decodedBytes": 3646,
+          "transferBytes": 1213
+        },
+        {
+          "path": "/noat-logo.svg",
+          "startMs": 180.5,
+          "endMs": 1330.3999996185303,
+          "wireBodyBytes": 585,
+          "decodedBytes": 1407,
+          "transferBytes": 885
+        },
+        {
+          "path": "/noat-icon.svg",
+          "startMs": 546,
+          "endMs": 1404.5999994277954,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-0.woff2",
+          "startMs": 550.8999996185303,
+          "endMs": 1241.5,
+          "wireBodyBytes": 19164,
+          "decodedBytes": 19164,
+          "transferBytes": 19464
+        },
+        {
+          "path": "/fonts/font-3.woff2",
+          "startMs": 550.8999996185303,
+          "endMs": 1307.8999996185303,
+          "wireBodyBytes": 19488,
+          "decodedBytes": 19488,
+          "transferBytes": 19788
+        },
+        {
+          "path": "/fonts/font-1.woff2",
+          "startMs": 584.2999992370605,
+          "endMs": 1316.1999998092651,
+          "wireBodyBytes": 19412,
+          "decodedBytes": 19412,
+          "transferBytes": 19712
+        },
+        {
+          "path": "/fonts/font-2.woff2",
+          "startMs": 610.0999994277954,
+          "endMs": 1346.1999998092651,
+          "wireBodyBytes": 19192,
+          "decodedBytes": 19192,
+          "transferBytes": 19492
+        },
+        {
+          "path": "/flags/USD.svg",
+          "startMs": 640.0999994277954,
+          "endMs": 1465.6999998092651,
+          "wireBodyBytes": 298,
+          "decodedBytes": 650,
+          "transferBytes": 598
+        },
+        {
+          "path": "/flags/GBP.svg",
+          "startMs": 640.0999994277954,
+          "endMs": 1502.0999994277954,
+          "wireBodyBytes": 293,
+          "decodedBytes": 505,
+          "transferBytes": 593
+        },
+        {
+          "path": "/flags/JPY.svg",
+          "startMs": 640.2999992370605,
+          "endMs": 1488.7999992370605,
+          "wireBodyBytes": 295,
+          "decodedBytes": 485,
+          "transferBytes": 595
+        },
+        {
+          "path": "/flags/EUR.svg",
+          "startMs": 640.2999992370605,
+          "endMs": 1570.5999994277954,
+          "wireBodyBytes": 345,
+          "decodedBytes": 1296,
+          "transferBytes": 645
+        },
+        {
+          "path": "/flags/CAD.svg",
+          "startMs": 640.8999996185303,
+          "endMs": 1607.5999994277954,
+          "wireBodyBytes": 354,
+          "decodedBytes": 632,
+          "transferBytes": 654
+        },
+        {
+          "path": "/flags/AUD.svg",
+          "startMs": 641.1999998092651,
+          "endMs": 1474.0999994277954,
+          "wireBodyBytes": 572,
+          "decodedBytes": 1256,
+          "transferBytes": 872
+        },
+        {
+          "path": "/_app/immutable/nodes/1.C94w_y_w.js",
+          "startMs": 695.6999998092651,
+          "endMs": 1449.6999998092651,
+          "wireBodyBytes": 308,
+          "decodedBytes": 578,
+          "transferBytes": 608
+        },
+        {
+          "path": "/api/account",
+          "startMs": 1408,
+          "endMs": 1624.6999998092651,
+          "wireBodyBytes": 29,
+          "decodedBytes": 29,
+          "transferBytes": 329
+        },
+        {
+          "path": "/noat-logo-white.svg",
+          "startMs": 1408.0999994277954,
+          "endMs": 1630.0999994277954,
+          "wireBodyBytes": 583,
+          "decodedBytes": 1407,
+          "transferBytes": 883
+        },
+        {
+          "path": "/noat-icon-white.svg",
+          "startMs": 1410.5999994277954,
+          "endMs": 1645,
+          "wireBodyBytes": 236,
+          "decodedBytes": 373,
+          "transferBytes": 536
+        },
+        {
+          "path": "/fonts/font-5.woff2",
+          "startMs": 1411.5999994277954,
+          "endMs": 2178.199999809265,
+          "wireBodyBytes": 38092,
+          "decodedBytes": 38092,
+          "transferBytes": 38392
+        },
+        {
+          "path": "/fonts/font-4.woff2",
+          "startMs": 1450.8999996185303,
+          "endMs": 2386.699999809265,
+          "wireBodyBytes": 37248,
+          "decodedBytes": 37248,
+          "transferBytes": 37548
+        },
+        {
+          "path": "/api/rates/bootstrap",
+          "startMs": 1579.7999992370605,
+          "endMs": 2674,
+          "wireBodyBytes": 72172,
+          "decodedBytes": 72172,
+          "transferBytes": 72472
+        },
+        {
+          "path": "/api/rates/archive?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=7D",
+          "startMs": 1596.1999998092651,
+          "endMs": 1803.3999996185303,
+          "wireBodyBytes": 209,
+          "decodedBytes": 209,
+          "transferBytes": 509
+        },
+        {
+          "path": "/api/rates/intraday?base=GBP&symbols=AUD%2CCAD%2CEUR%2CJPY%2CUSD&range=24H",
+          "startMs": 1597.7999992370605,
+          "endMs": 2553.5,
+          "wireBodyBytes": 49288,
+          "decodedBytes": 49288,
+          "transferBytes": 49588
+        },
+        {
+          "path": "/_app/immutable/workers/history-worker-BflvKufF.js",
+          "startMs": 1811.5,
+          "endMs": 1807.5,
+          "wireBodyBytes": 3967,
+          "decodedBytes": 11370,
+          "transferBytes": 4267
+        },
+        {
+          "path": "/favicon.svg",
+          "startMs": 2401.3999996185303,
+          "endMs": 2568.2999992370605,
+          "wireBodyBytes": 241,
+          "decodedBytes": 407,
+          "transferBytes": 541
+        }
+      ],
+      "longTasksTotalMs": {
+        "median": 401,
+        "min": 395,
+        "max": 465
+      }
+    }
+  },
+  "indices": {
+    "pocket": {
+      "listReadyMs": {
+        "median": 1970.3,
+        "min": 1929.6,
+        "max": 1987.3
+      },
+      "historyReadyMs": {
+        "median": 2362.6,
+        "min": 2328.3,
+        "max": 2395.7
+      },
+      "chartReadyMs": {
+        "median": 2908.9,
+        "min": 2874,
+        "max": 3024.8
+      },
+      "fcpMs": {
+        "median": 676,
+        "min": 656,
+        "max": 828
+      },
+      "wireBodyBytesToChart": {
+        "median": 339360,
+        "min": 339360,
+        "max": 339360
+      },
+      "layoutShift": {
+        "median": 0.017,
+        "min": 0.017,
+        "max": 0.017
+      }
+    },
+    "signal": {
+      "listReadyMs": {
+        "median": 1951.6,
+        "min": 1930.2,
+        "max": 1960.8
+      },
+      "historyReadyMs": {
+        "median": 2372.1,
+        "min": 2349.9,
+        "max": 2393.2
+      },
+      "chartReadyMs": {
+        "median": 3081.9,
+        "min": 3038.4,
+        "max": 3085.5
+      },
+      "fcpMs": {
+        "median": 664,
+        "min": 660,
+        "max": 696
+      },
+      "wireBodyBytesToChart": {
+        "median": 377427,
+        "min": 377427,
+        "max": 377427
+      },
+      "layoutShift": {
+        "median": 0.017,
+        "min": 0.017,
+        "max": 0.017
+      }
+    }
+  },
+  "compressionExperiment": {
+    "pocket": {
+      "baseline": {
+        "interfaceReadyMs": {
+          "median": 1406.7,
+          "min": 1334.4,
+          "max": 1712.1
+        },
+        "ratesReadyMs": {
+          "median": 2419,
+          "min": 2390.3,
+          "max": 2465.3
+        },
+        "wireBodyBytesToRates": {
+          "median": 295047,
+          "min": 295047,
+          "max": 295047
+        }
+      },
+      "after": {
+        "interfaceReadyMs": {
+          "median": 1614.8,
+          "min": 1541.8,
+          "max": 1677.5
+        },
+        "ratesReadyMs": {
+          "median": 1945.7,
+          "min": 1923.7,
+          "max": 1949.1
+        },
+        "wireBodyBytesToRates": {
+          "median": 182947,
+          "min": 182947,
+          "max": 182947
+        }
+      },
+      "offlineReloadsPassed": true
+    },
+    "signal": {
+      "baseline": {
+        "interfaceReadyMs": {
+          "median": 1740.4,
+          "min": 1686.8,
+          "max": 1891.4
+        },
+        "ratesReadyMs": {
+          "median": 2848.8,
+          "min": 2800.6,
+          "max": 2980
+        },
+        "wireBodyBytesToRates": {
+          "median": 371206,
+          "min": 371206,
+          "max": 371206
+        }
+      },
+      "after": {
+        "interfaceReadyMs": {
+          "median": 1729.4,
+          "min": 1675.7,
+          "max": 1733.1
+        },
+        "ratesReadyMs": {
+          "median": 2076.7,
+          "min": 2065.4,
+          "max": 2090
+        },
+        "wireBodyBytesToRates": {
+          "median": 183525,
+          "min": 183525,
+          "max": 221617
+        }
+      },
+      "offlineReloadsPassed": true
+    }
+  },
+  "limitations": [
+    "Local server: excludes public DNS, TLS and geographic server latency.",
+    "Throttling is applied to the page target; service-worker background throughput is not a controlled speed measurement.",
+    "Wire bytes count completed response bodies at the readiness mark, excluding in-flight bytes and HTTP headers.",
+    "editAutomationElapsedMs includes automation/focus latency and is not an INP measurement.",
+    "Alternative chart import bundles are not feature-equivalent Noat implementations or rendering benchmarks.",
+    "The compression experiment adds a local proxy compressing JSON only, with identical source and data; three paired runs per appearance.",
+    "Signal readiness can precede its final font downloads; bytes-to-ready should not be mistaken for total transfer saved.",
+    "The layout observer records underlying geometry as well as changes potentially obscured by the startup overlay; a separate current-preferences probe confirmed the main geometry shift."
+  ],
+  "chartImportExperiment": {
+    "measuredAt": "2026-11-27T20:30:05.504Z",
+    "node": "v24.19.0",
+    "viteVersion": "8.3.8",
+    "rolldownVersion": "1.2.19",
+    "packages": {
+      "uplot": {
+        "version": "1.6.32",
+        "license": "MIT"
+      },
+      "chart.js": {
+        "version": "4.6.2",
+        "license": "MIT"
+      },
+      "chartjs-plugin-zoom": {
+        "version": "3.0.2",
+        "license": "MIT"
+      },
+      "d3-scale": {
+        "version": "4.0.3",
+        "license": "ISC"
+      },
+      "d3-shape": {
+        "version": "3.2.1",
+        "license": "ISC"
+      },
+      "d3-array": {
+        "version": "3.2.5",
+        "license": "ISC"
+      },
+      "d3-axis": {
+        "version": "3.0.1",
+        "license": "ISC"
+      },
+      "d3-brush": {
+        "version": "3.0.1",
+        "license": "ISC"
+      },
+      "d3-zoom": {
+        "version": "3.0.1",
+        "license": "ISC"
+      },
+      "d3-selection": {
+        "version": "3.0.1",
+        "license": "ISC"
+      }
+    },
+    "entries": {
+      "echarts-actual": "import { init, use } from 'echarts/core';\nimport { LineChart } from 'echarts/charts';\nimport { GridComponent, TooltipComponent, DataZoomInsideComponent, BrushComponent, ToolboxComponent } from 'echarts/components';\nimport { CanvasRenderer } from 'echarts/renderers';\nuse([LineChart, GridComponent, TooltipComponent, DataZoomInsideComponent, BrushComponent, ToolboxComponent, CanvasRenderer]);\nglobalThis.NoatChartSize = { init };\n",
+      "echarts-without-toolbox": "import { init, use } from 'echarts/core';\nimport { LineChart } from 'echarts/charts';\nimport { GridComponent, TooltipComponent, DataZoomInsideComponent, BrushComponent } from 'echarts/components';\nimport { CanvasRenderer } from 'echarts/renderers';\nuse([LineChart, GridComponent, TooltipComponent, DataZoomInsideComponent, BrushComponent, CanvasRenderer]);\nglobalThis.NoatChartSize = { init };\n",
+      "echarts-without-brush-toolbox": "import { init, use } from 'echarts/core';\nimport { LineChart } from 'echarts/charts';\nimport { GridComponent, TooltipComponent, DataZoomInsideComponent } from 'echarts/components';\nimport { CanvasRenderer } from 'echarts/renderers';\nuse([LineChart, GridComponent, TooltipComponent, DataZoomInsideComponent, CanvasRenderer]);\nglobalThis.NoatChartSize = { init };\n",
+      "echarts-line-grid": "import { init, use } from 'echarts/core';\nimport { LineChart } from 'echarts/charts';\nimport { GridComponent } from 'echarts/components';\nimport { CanvasRenderer } from 'echarts/renderers';\nuse([LineChart, GridComponent, CanvasRenderer]);\nglobalThis.NoatChartSize = { init };\n",
+      "echarts-markarea-hypothesis": "import { init, use } from 'echarts/core';\nimport { LineChart } from 'echarts/charts';\nimport { GridComponent, TooltipComponent, DataZoomInsideComponent, MarkAreaComponent } from 'echarts/components';\nimport { CanvasRenderer } from 'echarts/renderers';\nuse([LineChart, GridComponent, TooltipComponent, DataZoomInsideComponent, MarkAreaComponent, CanvasRenderer]);\nglobalThis.NoatChartSize = { init };\n",
+      "echarts-without-toolbox-svg": "import { init, use } from 'echarts/core';\nimport { LineChart } from 'echarts/charts';\nimport { GridComponent, TooltipComponent, DataZoomInsideComponent, BrushComponent } from 'echarts/components';\nimport { SVGRenderer } from 'echarts/renderers';\nuse([LineChart, GridComponent, TooltipComponent, DataZoomInsideComponent, BrushComponent, SVGRenderer]);\nglobalThis.NoatChartSize = { init };\n",
+      "uplot": "import uPlot from 'uplot';\nimport 'uplot/dist/uPlot.min.css';\nglobalThis.NoatChartSize = { uPlot };\n",
+      "chartjs-line-linear": "import { Chart, LineController, LineElement, PointElement, LinearScale, Tooltip, Filler } from 'chart.js';\nChart.register(LineController, LineElement, PointElement, LinearScale, Tooltip, Filler);\nglobalThis.NoatChartSize = { Chart };\n",
+      "chartjs-line-linear-zoom": "import { Chart, LineController, LineElement, PointElement, LinearScale, Tooltip, Filler } from 'chart.js';\nimport zoomPlugin from 'chartjs-plugin-zoom';\nChart.register(LineController, LineElement, PointElement, LinearScale, Tooltip, Filler, zoomPlugin);\nglobalThis.NoatChartSize = { Chart };\n",
+      "d3-time-line-brush-zoom": "import { scaleUtc, scaleLinear } from 'd3-scale';\nimport { line, area } from 'd3-shape';\nimport { bisector, extent } from 'd3-array';\nimport { axisBottom, axisRight } from 'd3-axis';\nimport { brushX } from 'd3-brush';\nimport { zoom, zoomIdentity } from 'd3-zoom';\nimport { select, pointer } from 'd3-selection';\nglobalThis.NoatChartSize = { scaleUtc, scaleLinear, line, area, bisector, extent, axisBottom, axisRight, brushX, zoom, zoomIdentity, select, pointer };\n",
+      "d3-time-line": "import { scaleUtc, scaleLinear } from 'd3-scale';\nimport { line, area } from 'd3-shape';\nimport { bisector, extent } from 'd3-array';\nglobalThis.NoatChartSize = { scaleUtc, scaleLinear, line, area, bisector, extent };\n"
+    },
+    "rows": [
+      {
+        "name": "echarts-actual",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/echarts-actual-_zPsZJa4.js",
+            "raw": 564807,
+            "gzip": 188903,
+            "brotli": 159960,
+            "sha256": "8fc2376681483c2f30f79903601ed75dd5015800f75be0649a0bcdca53d1b68c"
+          }
+        ],
+        "totals": {
+          "raw": 564807,
+          "gzip": 188903,
+          "brotli": 159960
+        }
+      },
+      {
+        "name": "echarts-without-toolbox",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/echarts-without-toolbox-COlTv4uk.js",
+            "raw": 544342,
+            "gzip": 181927,
+            "brotli": 154275,
+            "sha256": "11b01fc843ad344dca9a6252b80464ff2339abc31f04810986821e5a1288363f"
+          }
+        ],
+        "totals": {
+          "raw": 544342,
+          "gzip": 181927,
+          "brotli": 154275
+        }
+      },
+      {
+        "name": "echarts-without-brush-toolbox",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/echarts-without-brush-toolbox-CfFvs4WI.js",
+            "raw": 513797,
+            "gzip": 171690,
+            "brotli": 145842,
+            "sha256": "b7270ddc7ec34768d6879c785e31d55b7c89eed64eab78ebd14c9dbe797f36db"
+          }
+        ],
+        "totals": {
+          "raw": 513797,
+          "gzip": 171690,
+          "brotli": 145842
+        }
+      },
+      {
+        "name": "echarts-line-grid",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/echarts-line-grid-BwXMmFT-.js",
+            "raw": 467836,
+            "gzip": 156983,
+            "brotli": 133686,
+            "sha256": "745c320925b20f35c2fc35ff0ede0490e8d3f3f60559e991a38bd3070fb192ac"
+          }
+        ],
+        "totals": {
+          "raw": 467836,
+          "gzip": 156983,
+          "brotli": 133686
+        }
+      },
+      {
+        "name": "echarts-markarea-hypothesis",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/echarts-markarea-hypothesis-fTmc3Nrx.js",
+            "raw": 523195,
+            "gzip": 174867,
+            "brotli": 148402,
+            "sha256": "2f86e70306b650575ba5e6a93995f4cbcaa77760e47cecae5569c25ba25361bc"
+          }
+        ],
+        "totals": {
+          "raw": 523195,
+          "gzip": 174867,
+          "brotli": 148402
+        }
+      },
+      {
+        "name": "echarts-without-toolbox-svg",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/echarts-without-toolbox-svg-Czqf8i2H.js",
+            "raw": 551904,
+            "gzip": 185675,
+            "brotli": 157436,
+            "sha256": "08a308978d799d9bc85832f40633381f9310b8733f554ce9e9fb74fc1929b82d"
+          }
+        ],
+        "totals": {
+          "raw": 551904,
+          "gzip": 185675,
+          "brotli": 157436
+        }
+      },
+      {
+        "name": "uplot",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/uplot-Dai8pJTJ.js",
+            "raw": 51004,
+            "gzip": 22006,
+            "brotli": 19868,
+            "sha256": "656003d3ef9d4f938e844cbe595882696a6f3c201412f27b38cbcb644da088c8"
+          },
+          {
+            "type": "asset",
+            "name": "assets/uplot-CnsZ1jie.css",
+            "raw": 1644,
+            "gzip": 690,
+            "brotli": 545,
+            "sha256": "0fd9465202f6dfceac29e67c17e5ac9fb1b7ba7615c1bb08782391b791d9f1e0"
+          }
+        ],
+        "totals": {
+          "raw": 52648,
+          "gzip": 22696,
+          "brotli": 20413
+        }
+      },
+      {
+        "name": "chartjs-line-linear",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/chartjs-line-linear-Bh_BoiN1.js",
+            "raw": 160676,
+            "gzip": 55803,
+            "brotli": 48990,
+            "sha256": "8de4b2209fe7dc655b771a4d6be8edf591c734f4a378cce186be9eebe2fafe61"
+          }
+        ],
+        "totals": {
+          "raw": 160676,
+          "gzip": 55803,
+          "brotli": 48990
+        }
+      },
+      {
+        "name": "chartjs-line-linear-zoom",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/chartjs-line-linear-zoom-DgYi5q1X.js",
+            "raw": 181486,
+            "gzip": 62509,
+            "brotli": 54848,
+            "sha256": "820b9cee26bfbfdf79b5c0b78d8dbb015b9f6fceed3097adc5d5783c1f46b620"
+          }
+        ],
+        "totals": {
+          "raw": 181486,
+          "gzip": 62509,
+          "brotli": 54848
+        }
+      },
+      {
+        "name": "d3-time-line-brush-zoom",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/d3-time-line-brush-zoom-xPbaVtLF.js",
+            "raw": 104936,
+            "gzip": 32674,
+            "brotli": 28808,
+            "sha256": "3f4378ef2bc0e7d056a53e51f9db1323fe3068bf9999872329f0fb744789facf"
+          }
+        ],
+        "totals": {
+          "raw": 104936,
+          "gzip": 32674,
+          "brotli": 28808
+        }
+      },
+      {
+        "name": "d3-time-line",
+        "files": [
+          {
+            "type": "chunk",
+            "name": "assets/d3-time-line-Ch8bjnWZ.js",
+            "raw": 52963,
+            "gzip": 16847,
+            "brotli": 14835,
+            "sha256": "4df9bfb7b8fe31a9be74208eab892f5c2f25f6c7e610a234720907d7f02a53a2"
+          }
+        ],
+        "totals": {
+          "raw": 52963,
+          "gzip": 16847,
+          "brotli": 14835
+        }
+      }
+    ]
+  },
+  "layoutProbe": [
+    {
+      "mode": "legacy",
+      "shifts": [
+        {
+          "at": 1462.1000003814697,
+          "value": 3.183087594359101e-05,
+          "sources": [
+            {
+              "before": {
+                "x": 287.109375,
+                "y": 147.203125,
+                "width": 75.890625,
+                "height": 17,
+                "top": 147.203125,
+                "right": 363,
+                "bottom": 164.203125,
+                "left": 287.109375
+              },
+              "after": {
+                "x": 281.09375,
+                "y": 146.203125,
+                "width": 81.90625,
+                "height": 17,
+                "top": 146.203125,
+                "right": 363,
+                "bottom": 163.203125,
+                "left": 281.09375
+              }
+            }
+          ]
+        },
+        {
+          "at": 1950.8000001907349,
+          "value": 0.00010453148298210179,
+          "sources": [
+            {
+              "before": {
+                "x": 56.115394592285156,
+                "y": 135.453125,
+                "width": 237.28445434570312,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 293.3998489379883,
+                "bottom": 174.546875,
+                "left": 56.115394592285156
+              },
+              "after": {
+                "x": 56.115394592285156,
+                "y": 135.453125,
+                "width": 237.28445434570312,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 293.3998489379883,
+                "bottom": 174.546875,
+                "left": 56.115394592285156
+              }
+            },
+            {
+              "before": {
+                "x": 51.078125,
+                "y": 135.453125,
+                "width": 218.015625,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 269.09375,
+                "bottom": 174.546875,
+                "left": 51.078125
+              },
+              "after": {
+                "x": 51.078125,
+                "y": 135.453125,
+                "width": 218.015625,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 269.09375,
+                "bottom": 174.546875,
+                "left": 51.078125
+              }
+            }
+          ]
+        },
+        {
+          "at": 2010.1999998092651,
+          "value": 6.220055185711842e-06,
+          "sources": [
+            {
+              "before": {
+                "x": 26,
+                "y": 147.453125,
+                "width": 12.078125,
+                "height": 29,
+                "top": 147.453125,
+                "right": 38.078125,
+                "bottom": 176.453125,
+                "left": 26
+              },
+              "after": {
+                "x": 26,
+                "y": 144.453125,
+                "width": 13,
+                "height": 29,
+                "top": 144.453125,
+                "right": 39,
+                "bottom": 173.453125,
+                "left": 26
+              }
+            },
+            {
+              "before": {
+                "x": 31.915006637573242,
+                "y": 147.453125,
+                "width": 11.655389785766602,
+                "height": 29,
+                "top": 147.453125,
+                "right": 43.570396423339844,
+                "bottom": 176.453125,
+                "left": 31.915006637573242
+              },
+              "after": {
+                "x": 31.915006637573242,
+                "y": 144.453125,
+                "width": 12.545000076293945,
+                "height": 29,
+                "top": 144.453125,
+                "right": 44.46000671386719,
+                "bottom": 173.453125,
+                "left": 31.915006637573242
+              }
+            }
+          ]
+        },
+        {
+          "at": 2690.699999809265,
+          "value": 0.000841112426828679,
+          "sources": [
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "face-name",
+              "before": {
+                "x": 304.9798583984375,
+                "y": 146.203125,
+                "width": 52.140167236328125,
+                "height": 17,
+                "top": 146.203125,
+                "right": 357.1200256347656,
+                "bottom": 163.203125,
+                "left": 304.9798583984375
+              },
+              "after": {
+                "x": 239.87249755859375,
+                "y": 146.203125,
+                "width": 117.24749755859375,
+                "height": 17,
+                "top": 146.203125,
+                "right": 357.1199951171875,
+                "bottom": 163.203125,
+                "left": 239.87249755859375
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 300.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 300.390625,
+                "right": 329,
+                "bottom": 316.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 300.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 300.390625,
+                "right": 280.046875,
+                "bottom": 316.328125,
+                "left": 270.28125
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 374.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 374.390625,
+                "right": 329,
+                "bottom": 390.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 374.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 374.390625,
+                "right": 280.046875,
+                "bottom": 390.328125,
+                "left": 270.28125
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 448.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 448.390625,
+                "right": 329,
+                "bottom": 464.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 448.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 448.390625,
+                "right": 280.046875,
+                "bottom": 464.328125,
+                "left": 270.28125
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 522.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 522.390625,
+                "right": 329,
+                "bottom": 538.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 522.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 522.390625,
+                "right": 280.046875,
+                "bottom": 538.328125,
+                "left": 270.28125
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "current",
+      "shifts": [
+        {
+          "at": 1486.8999996185303,
+          "value": 0.1661386674913999,
+          "sources": [
+            {
+              "node": "DIV",
+              "id": "watchlist",
+              "classes": "watchlist",
+              "before": {
+                "x": 14,
+                "y": 320.140625,
+                "width": 362,
+                "height": 449,
+                "top": 320.140625,
+                "right": 376,
+                "bottom": 769.140625,
+                "left": 14
+              },
+              "after": {
+                "x": 14,
+                "y": 256,
+                "width": 362,
+                "height": 371,
+                "top": 256,
+                "right": 376,
+                "bottom": 627,
+                "left": 14
+              }
+            },
+            {
+              "node": "DIV",
+              "id": "",
+              "classes": "base-stage",
+              "before": {
+                "x": 6,
+                "y": 76,
+                "width": 314,
+                "height": 185.140625,
+                "top": 76,
+                "right": 320,
+                "bottom": 261.140625,
+                "left": 6
+              },
+              "after": {
+                "x": 14,
+                "y": 124,
+                "width": 362,
+                "height": 65,
+                "top": 124,
+                "right": 376,
+                "bottom": 189,
+                "left": 14
+              }
+            },
+            {
+              "node": "DIV",
+              "id": "",
+              "classes": "list-heading",
+              "before": {
+                "x": 14,
+                "y": 270.140625,
+                "width": 362,
+                "height": 40,
+                "top": 270.140625,
+                "right": 376,
+                "bottom": 310.140625,
+                "left": 14
+              },
+              "after": {
+                "x": 14,
+                "y": 206,
+                "width": 362,
+                "height": 40,
+                "top": 206,
+                "right": 376,
+                "bottom": 246,
+                "left": 14
+              }
+            },
+            {
+              "node": "DIV",
+              "id": "",
+              "classes": "base-paper",
+              "before": {
+                "x": 19,
+                "y": 170,
+                "width": 304,
+                "height": 19,
+                "top": 170,
+                "right": 323,
+                "bottom": 189,
+                "left": 19
+              },
+              "after": {
+                "x": 14,
+                "y": 124,
+                "width": 362,
+                "height": 65,
+                "top": 124,
+                "right": 376,
+                "bottom": 189,
+                "left": 14
+              }
+            }
+          ]
+        },
+        {
+          "at": 2269.0999994277954,
+          "value": 8.638965535710892e-05,
+          "sources": [
+            {
+              "before": {
+                "x": 56.115394592285156,
+                "y": 135.453125,
+                "width": 194.824462890625,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 250.93985748291016,
+                "bottom": 174.546875,
+                "left": 56.115394592285156
+              },
+              "after": {
+                "x": 56.115394592285156,
+                "y": 135.453125,
+                "width": 194.824462890625,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 250.93985748291016,
+                "bottom": 174.546875,
+                "left": 56.115394592285156
+              }
+            },
+            {
+              "before": {
+                "x": 51.078125,
+                "y": 135.453125,
+                "width": 174.015625,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 225.09375,
+                "bottom": 174.546875,
+                "left": 51.078125
+              },
+              "after": {
+                "x": 51.078125,
+                "y": 135.453125,
+                "width": 174.015625,
+                "height": 39.09375,
+                "top": 135.453125,
+                "right": 225.09375,
+                "bottom": 174.546875,
+                "left": 51.078125
+              }
+            }
+          ]
+        },
+        {
+          "at": 2306.199999809265,
+          "value": 6.220055185711842e-06,
+          "sources": [
+            {
+              "before": {
+                "x": 26,
+                "y": 147.453125,
+                "width": 12.078125,
+                "height": 29,
+                "top": 147.453125,
+                "right": 38.078125,
+                "bottom": 176.453125,
+                "left": 26
+              },
+              "after": {
+                "x": 26,
+                "y": 144.453125,
+                "width": 13,
+                "height": 29,
+                "top": 144.453125,
+                "right": 39,
+                "bottom": 173.453125,
+                "left": 26
+              }
+            },
+            {
+              "before": {
+                "x": 31.915006637573242,
+                "y": 147.453125,
+                "width": 11.655389785766602,
+                "height": 29,
+                "top": 147.453125,
+                "right": 43.570396423339844,
+                "bottom": 176.453125,
+                "left": 31.915006637573242
+              },
+              "after": {
+                "x": 31.915006637573242,
+                "y": 144.453125,
+                "width": 12.545000076293945,
+                "height": 29,
+                "top": 144.453125,
+                "right": 44.46000671386719,
+                "bottom": 173.453125,
+                "left": 31.915006637573242
+              }
+            }
+          ]
+        },
+        {
+          "at": 2828.5999994277954,
+          "value": 0.0008450961241212368,
+          "sources": [
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "face-name",
+              "before": {
+                "x": 262.51983642578125,
+                "y": 146.203125,
+                "width": 52.140167236328125,
+                "height": 17,
+                "top": 146.203125,
+                "right": 314.6600036621094,
+                "bottom": 163.203125,
+                "left": 262.51983642578125
+              },
+              "after": {
+                "x": 197.41250610351562,
+                "y": 146.203125,
+                "width": 117.24749755859375,
+                "height": 17,
+                "top": 146.203125,
+                "right": 314.6600036621094,
+                "bottom": 163.203125,
+                "left": 197.41250610351562
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 300.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 300.390625,
+                "right": 329,
+                "bottom": 316.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 300.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 300.390625,
+                "right": 280.046875,
+                "bottom": 316.328125,
+                "left": 270.28125
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 374.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 374.390625,
+                "right": 329,
+                "bottom": 390.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 374.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 374.390625,
+                "right": 280.046875,
+                "bottom": 390.328125,
+                "left": 270.28125
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 448.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 448.390625,
+                "right": 329,
+                "bottom": 464.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 448.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 448.390625,
+                "right": 280.046875,
+                "bottom": 464.328125,
+                "left": 270.28125
+              }
+            },
+            {
+              "node": "SPAN",
+              "id": "",
+              "classes": "row-change",
+              "before": {
+                "x": 319.234375,
+                "y": 522.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 522.390625,
+                "right": 329,
+                "bottom": 538.328125,
+                "left": 319.234375
+              },
+              "after": {
+                "x": 270.28125,
+                "y": 522.390625,
+                "width": 9.765625,
+                "height": 15.9375,
+                "top": 522.390625,
+                "right": 280.046875,
+                "bottom": 538.328125,
+                "left": 270.28125
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

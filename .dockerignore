@@ -1,0 +1,33 @@
+# Only build inputs enter the context. Local credentials, databases, Git history,
+# screenshots and development output are excluded even when new files appear.
+**
+!package.json
+!pnpm-lock.yaml
+!app.config.js
+!server.mjs
+!vite.config.ts
+!tsconfig.json
+!LICENSE
+!src/
+!src/**
+!static/
+!static/**
+!data/
+!data/**
+!migrations/
+!migrations/**
+!scripts/
+!scripts/build/
+!scripts/build/**
+!scripts/history/
+!scripts/history/backfill.ts
+!scripts/indices/
+!scripts/indices/refresh.ts
+!scripts/migrate.ts
+# These stay excluded even if accidentally placed inside an allowed directory.
+**/.env*
+**/.dev.vars*
+**/*.pem
+**/*.key
+**/*.sqlite*
+static/licenses/dependencies.txt

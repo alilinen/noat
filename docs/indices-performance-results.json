@@ -1,0 +1,741 @@
+{
+  "comparison": {
+    "label": "before",
+    "targets": [
+      {
+        "origin": "http://127.0.0.1:4207",
+        "label": "before"
+      },
+      {
+        "origin": "http://127.0.0.1:4208",
+        "label": "after"
+      }
+    ],
+    "measuredAt": "2026-11-27T14:46:29.573Z",
+    "browser": "149.0.7827.54",
+    "settings": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceScaleFactor": 3,
+      "cpuSlowdown": 4,
+      "latencyMs": 150,
+      "downloadBitsPerSecond": 1600000,
+      "uploadBitsPerSecond": 750000,
+      "appearances": [
+        "pocket",
+        "signal"
+      ],
+      "runs": 5
+    },
+    "snapshot": {
+      "revision": 4764,
+      "generatedAt": "2026-11-27T13:57:47.586Z",
+      "currencies": 189
+    },
+    "limitations": [
+      "Local server: excludes public DNS, TLS and geographic server latency.",
+      "Throttling is applied to the page target; service-worker background throughput is not a controlled speed measurement.",
+      "Wire bytes count completed response bodies at the readiness mark, excluding in-flight bytes and HTTP headers.",
+      "editAutomationElapsedMs includes automation/focus latency and is not an INP measurement."
+    ],
+    "samples": [
+      {
+        "build": "before",
+        "run": 1,
+        "interfaceReadyMs": 1375.1999998092651,
+        "ratesReadyMs": 2314,
+        "lcpMs": 760,
+        "layoutShift": 0.00022272692978651966,
+        "fcpMs": 760,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2510,
+        "editAutomationElapsedMs": 172.5,
+        "wireBodyBytesToRates": 290778,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": [],
+        "offlineCache": {
+          "names": [
+            "workbox-precache-v2-http://127.0.0.1:4207/"
+          ],
+          "entries": 226,
+          "decodedBytes": 2608813,
+          "inspectedAtMs": 3018.5999994277954
+        },
+        "cachedOfflineReadyMs": 604.3999996185303
+      },
+      {
+        "build": "after",
+        "run": 1,
+        "interfaceReadyMs": 1673.1000003814697,
+        "ratesReadyMs": 2229.300000190735,
+        "lcpMs": 644,
+        "layoutShift": 0,
+        "fcpMs": 644,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2417.8999996185303,
+        "editAutomationElapsedMs": 146.79999923706055,
+        "wireBodyBytesToRates": 243892,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": [],
+        "offlineCache": {
+          "names": [
+            "workbox-precache-v2-http://127.0.0.1:4208/"
+          ],
+          "entries": 229,
+          "decodedBytes": 2616425,
+          "inspectedAtMs": 2989.699999809265
+        },
+        "cachedOfflineReadyMs": 600
+      },
+      {
+        "build": "before",
+        "run": 1,
+        "interfaceReadyMs": 1403.3000001907349,
+        "ratesReadyMs": 2464.699999809265,
+        "lcpMs": 572,
+        "layoutShift": 0.00014258241411140466,
+        "fcpMs": 572,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2653.199999809265,
+        "editAutomationElapsedMs": 145.39999961853027,
+        "wireBodyBytesToRates": 366937,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": [],
+        "offlineCache": {
+          "names": [
+            "workbox-precache-v2-http://127.0.0.1:4207/"
+          ],
+          "entries": 226,
+          "decodedBytes": 2608813,
+          "inspectedAtMs": 3198.6000003814697
+        },
+        "cachedOfflineReadyMs": 664.5
+      },
+      {
+        "build": "after",
+        "run": 1,
+        "interfaceReadyMs": 1468.3000001907349,
+        "ratesReadyMs": 2489,
+        "lcpMs": 712,
+        "layoutShift": 0.00014258241411140466,
+        "fcpMs": 712,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2681.9000005722046,
+        "editAutomationElapsedMs": 149.69999980926514,
+        "wireBodyBytesToRates": 369339,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": [],
+        "offlineCache": {
+          "names": [
+            "workbox-precache-v2-http://127.0.0.1:4208/"
+          ],
+          "entries": 229,
+          "decodedBytes": 2616425,
+          "inspectedAtMs": 3242.2000007629395
+        },
+        "cachedOfflineReadyMs": 685.3000001907349
+      },
+      {
+        "build": "after",
+        "run": 2,
+        "interfaceReadyMs": 1610.5,
+        "ratesReadyMs": 2366.5999994277954,
+        "lcpMs": 572,
+        "layoutShift": 0.00022272692978651966,
+        "fcpMs": 572,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2530.300000190735,
+        "editAutomationElapsedMs": 144.60000038146973,
+        "wireBodyBytesToRates": 293180,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 2,
+        "interfaceReadyMs": 1473.5999994277954,
+        "ratesReadyMs": 2297.5999994277954,
+        "lcpMs": 648,
+        "layoutShift": 0.00022272692978651966,
+        "fcpMs": 648,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2453.8999996185303,
+        "editAutomationElapsedMs": 134,
+        "wireBodyBytesToRates": 290778,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "after",
+        "run": 2,
+        "interfaceReadyMs": 1690,
+        "ratesReadyMs": 2819.7999992370605,
+        "lcpMs": 644,
+        "layoutShift": 0.16624941902956772,
+        "fcpMs": 644,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2982.8999996185303,
+        "editAutomationElapsedMs": 141.5,
+        "wireBodyBytesToRates": 369339,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 2,
+        "interfaceReadyMs": 1542.1999998092651,
+        "ratesReadyMs": 2679.5,
+        "lcpMs": 652,
+        "layoutShift": 0.1662812499055113,
+        "fcpMs": 652,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2842.699999809265,
+        "editAutomationElapsedMs": 136.5,
+        "wireBodyBytesToRates": 366937,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 3,
+        "interfaceReadyMs": 1444.8000001907349,
+        "ratesReadyMs": 2300.699999809265,
+        "lcpMs": 624,
+        "layoutShift": 0.00022272692978651966,
+        "fcpMs": 624,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2461.800000190735,
+        "editAutomationElapsedMs": 141.69999980926514,
+        "wireBodyBytesToRates": 290778,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "after",
+        "run": 3,
+        "interfaceReadyMs": 1600.3000001907349,
+        "ratesReadyMs": 2375.300000190735,
+        "lcpMs": 620,
+        "layoutShift": 0,
+        "fcpMs": 620,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2539.9000005722046,
+        "editAutomationElapsedMs": 143.80000019073486,
+        "wireBodyBytesToRates": 293180,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 3,
+        "interfaceReadyMs": 1479.8999996185303,
+        "ratesReadyMs": 2642.2999992370605,
+        "lcpMs": 632,
+        "layoutShift": 0.00014258241411140466,
+        "fcpMs": 632,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2806.699999809265,
+        "editAutomationElapsedMs": 143.80000019073486,
+        "wireBodyBytesToRates": 366937,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "after",
+        "run": 3,
+        "interfaceReadyMs": 1724.9000005722046,
+        "ratesReadyMs": 2776.9000005722046,
+        "lcpMs": 572,
+        "layoutShift": 0.16647214595935425,
+        "fcpMs": 572,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2942.6000003814697,
+        "editAutomationElapsedMs": 140.5,
+        "wireBodyBytesToRates": 369339,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      },
+      {
+        "build": "after",
+        "run": 4,
+        "interfaceReadyMs": 1613.6000003814697,
+        "ratesReadyMs": 2390.9000005722046,
+        "lcpMs": 632,
+        "layoutShift": 0,
+        "fcpMs": 632,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2546.1000003814697,
+        "editAutomationElapsedMs": 133.80000019073486,
+        "wireBodyBytesToRates": 293180,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 4,
+        "interfaceReadyMs": 1436.6999998092651,
+        "ratesReadyMs": 2143.6000003814697,
+        "lcpMs": 572,
+        "layoutShift": 0.00022272692978651966,
+        "fcpMs": 572,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2326.699999809265,
+        "editAutomationElapsedMs": 140.19999980926514,
+        "wireBodyBytesToRates": 290778,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "after",
+        "run": 4,
+        "interfaceReadyMs": 1698.5999994277954,
+        "ratesReadyMs": 2789.3999996185303,
+        "lcpMs": 636,
+        "layoutShift": 0.16624941902956772,
+        "fcpMs": 636,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2954,
+        "editAutomationElapsedMs": 142.4000005722046,
+        "wireBodyBytesToRates": 369339,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 4,
+        "interfaceReadyMs": 1494.0999994277954,
+        "ratesReadyMs": 2566.199999809265,
+        "lcpMs": 572,
+        "layoutShift": 0.16624941902956772,
+        "fcpMs": 572,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2753.2999992370605,
+        "editAutomationElapsedMs": 145.89999961853027,
+        "wireBodyBytesToRates": 366937,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 5,
+        "interfaceReadyMs": 1292.1000003814697,
+        "ratesReadyMs": 2285.800000190735,
+        "lcpMs": 708,
+        "layoutShift": 0.00022272692978651966,
+        "fcpMs": 708,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2440.699999809265,
+        "editAutomationElapsedMs": 136.5,
+        "wireBodyBytesToRates": 290778,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "after",
+        "run": 5,
+        "interfaceReadyMs": 1640.3000001907349,
+        "ratesReadyMs": 2393.8999996185303,
+        "lcpMs": 668,
+        "layoutShift": 0,
+        "fcpMs": 668,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "pocket",
+        "editConfirmedMs": 2556.699999809265,
+        "editAutomationElapsedMs": 144.30000019073486,
+        "wireBodyBytesToRates": 293180,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      },
+      {
+        "build": "before",
+        "run": 5,
+        "interfaceReadyMs": 1335,
+        "ratesReadyMs": 2486.0999994277954,
+        "lcpMs": 572,
+        "layoutShift": 0.00014258241411140466,
+        "fcpMs": 572,
+        "documentBytes": {
+          "wireBodyBytes": 2870,
+          "decodedBytes": 23740,
+          "transferBytes": 3170
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2666.3999996185303,
+        "editAutomationElapsedMs": 139,
+        "wireBodyBytesToRates": 366937,
+        "scriptWireBytesToRates": 74401,
+        "styleWireBytesToRates": 11334,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 13,
+        "errors": []
+      },
+      {
+        "build": "after",
+        "run": 5,
+        "interfaceReadyMs": 1720.3000001907349,
+        "ratesReadyMs": 2809.4000005722046,
+        "lcpMs": 672,
+        "layoutShift": 0.16624941902956772,
+        "fcpMs": 672,
+        "documentBytes": {
+          "wireBodyBytes": 2970,
+          "decodedBytes": 24404,
+          "transferBytes": 3270
+        },
+        "theme": "signal",
+        "editConfirmedMs": 2982.6000003814697,
+        "editAutomationElapsedMs": 152.60000038146973,
+        "wireBodyBytesToRates": 369339,
+        "scriptWireBytesToRates": 76247,
+        "styleWireBytesToRates": 11790,
+        "indicesDataRequestsBeforeRates": 0,
+        "compressedScriptResponses": 15,
+        "errors": []
+      }
+    ]
+  },
+  "indices": {
+    "measuredAt": "2026-11-27T14:47:14.686Z",
+    "browser": "149.0.7827.54",
+    "settings": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceScaleFactor": 3,
+      "cpuSlowdown": 4,
+      "latencyMs": 150,
+      "downloadBitsPerSecond": 1600000,
+      "uploadBitsPerSecond": 750000,
+      "appearances": [
+        "pocket",
+        "signal"
+      ],
+      "runs": 5
+    },
+    "origin": "http://127.0.0.1:4208",
+    "limitations": [
+      "New production route: no pre-integration production Indices equivalent.",
+      "Local server excludes public DNS/TLS/geographic latency.",
+      "Cold browser state; page-level CPU/network throttling. Shared server data caches may be warm.",
+      "Readiness is observed on animation frames after both loaded-data flags and an initialized visible canvas; no user interaction is required."
+    ],
+    "samples": [
+      {
+        "run": 1,
+        "listReadyMs": 1898.8999996185303,
+        "historyReadyMs": 2286.699999809265,
+        "chartReadyMs": 2837.5999994277954,
+        "lcpMs": 632,
+        "layoutShift": 0.015757422293224917,
+        "fcpMs": 632,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "pocket",
+        "errors": [],
+        "wireBodyBytesToChart": 337118,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 1,
+        "listReadyMs": 1910.6000003814697,
+        "historyReadyMs": 2345.699999809265,
+        "chartReadyMs": 3041.199999809265,
+        "lcpMs": 632,
+        "layoutShift": 0.015757422293224917,
+        "fcpMs": 632,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "signal",
+        "errors": [],
+        "wireBodyBytesToChart": 375185,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 2,
+        "listReadyMs": 1896.7000007629395,
+        "historyReadyMs": 2271.7000007629395,
+        "chartReadyMs": 2843.4000005722046,
+        "lcpMs": 628,
+        "layoutShift": 0.015718200377314015,
+        "fcpMs": 628,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "pocket",
+        "errors": [],
+        "wireBodyBytesToChart": 337118,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 2,
+        "listReadyMs": 1864.5,
+        "historyReadyMs": 2295.199999809265,
+        "chartReadyMs": 2998.800000190735,
+        "lcpMs": 628,
+        "layoutShift": 0.015718200377314015,
+        "fcpMs": 628,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "signal",
+        "errors": [],
+        "wireBodyBytesToChart": 375185,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 3,
+        "listReadyMs": 1841.2000007629395,
+        "historyReadyMs": 2234.800000190735,
+        "chartReadyMs": 2781.1000003814697,
+        "lcpMs": 632,
+        "layoutShift": 0.015718200377314015,
+        "fcpMs": 632,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "pocket",
+        "errors": [],
+        "wireBodyBytesToChart": 337118,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 3,
+        "listReadyMs": 1910.1000003814697,
+        "historyReadyMs": 2325.5,
+        "chartReadyMs": 3036.7000007629395,
+        "lcpMs": 624,
+        "layoutShift": 0.015757422293224917,
+        "fcpMs": 624,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "signal",
+        "errors": [],
+        "wireBodyBytesToChart": 375185,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 4,
+        "listReadyMs": 1815.2999992370605,
+        "historyReadyMs": 2199.5999994277954,
+        "chartReadyMs": 2761.5,
+        "lcpMs": 712,
+        "layoutShift": 0.015757422293224917,
+        "fcpMs": 712,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "pocket",
+        "errors": [],
+        "wireBodyBytesToChart": 337118,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 4,
+        "listReadyMs": 1898.5,
+        "historyReadyMs": 2318.5999994277954,
+        "chartReadyMs": 3036.300000190735,
+        "lcpMs": 620,
+        "layoutShift": 0.015757422293224917,
+        "fcpMs": 620,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "signal",
+        "errors": [],
+        "wireBodyBytesToChart": 375185,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 5,
+        "listReadyMs": 1849.8999996185303,
+        "historyReadyMs": 2222.199999809265,
+        "chartReadyMs": 2798.699999809265,
+        "lcpMs": 632,
+        "layoutShift": 0.015718200377314015,
+        "fcpMs": 632,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "pocket",
+        "errors": [],
+        "wireBodyBytesToChart": 337118,
+        "apiDecodedBytes": 31770
+      },
+      {
+        "run": 5,
+        "listReadyMs": 1904.8999996185303,
+        "historyReadyMs": 2338.699999809265,
+        "chartReadyMs": 3046.5,
+        "lcpMs": 632,
+        "layoutShift": 0.015757422293224917,
+        "fcpMs": 632,
+        "documentBytes": {
+          "wireBodyBytes": 2219,
+          "decodedBytes": 9564
+        },
+        "theme": "signal",
+        "errors": [],
+        "wireBodyBytesToChart": 375185,
+        "apiDecodedBytes": 31770
+      }
+    ]
+  }
+}

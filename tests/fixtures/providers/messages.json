@@ -1,0 +1,43 @@
+{
+  "observedPublicly": {
+    "capturedOn": "2026-11-18",
+    "frankfurterUsd": [
+      {"date":"2026-11-17","base":"USD","quote":"BTC","rate":0.000015472},
+      {"date":"2026-11-18","base":"USD","quote":"CNY","rate":6.6612},
+      {"date":"2026-11-18","base":"USD","quote":"CNH","rate":6.6609}
+    ],
+    "frankfurterExpandedBtc": {
+      "date":"2026-11-17","base":"USD","quote":"BTC","rate":0.000015471,
+      "providers":[
+        {"key":"CM","date":"2026-11-17","rate":0.000015406},
+        {"key":"ESTV","date":"2026-11-16","rate":0.000015455},
+        {"key":"JVCEA","date":"2026-11-16","rate":0.000015553}
+      ]
+    },
+    "frankfurterUsdBtcCoverage": {"base":"USD","quotes":["BTC"],"providers":null,"start_date":"2010-07-18","end_date":"2026-11-18"},
+    "openExchangeRatesWithoutKey": {"status":403,"body":{"error":true,"status":403,"message":"missing_app_id"}},
+    "finnhubWithoutKey": {"status":401,"body":{"error":"Please use an API key."}}
+  },
+  "synthetic": {
+    "asOf": "2026-11-18T12:00:00Z",
+    "openExchangeRates": {
+      "current": {"base":"USD","timestamp":1795003200,"rates":{"USD":1,"EUR":0.8,"CNY":7.2,"CNH":7.25,"BTC":0.0000125}},
+      "older": {"base":"USD","timestamp":1794999600,"rates":{"USD":1,"EUR":0.9}},
+      "quota": {"status":429,"body":{"error":true,"status":429}},
+      "malformed": {"base":"USD","timestamp":"yesterday","rates":{"EUR":0,"BTC":"unknown"}}
+    },
+    "finnhub": {
+      "current": {"type":"trade","data":[
+        {"s":"OANDA:EUR_USD","p":1.25,"t":1795003200000,"v":0},
+        {"s":"OANDA:USD_JPY","p":150,"t":1795003200000,"v":0},
+        {"s":"OANDA:USD_CNH","p":7.25,"t":1795003200000,"v":0},
+        {"s":"COINBASE:BTC-USD","p":80000,"t":1795003200000,"v":0.01},
+        {"s":"BINANCE:BTCUSDT","p":80010,"t":1795003200000,"v":0.02}
+      ]},
+      "older": {"type":"trade","data":[{"s":"OANDA:EUR_USD","p":1.24,"t":1795003199000,"v":0}]},
+      "ping": {"type":"ping"},
+      "error": {"type":"error","msg":"Synthetic subscription rejection"},
+      "malformed": {"type":"trade","data":[{"s":"OANDA:EUR_USD","p":-1,"t":"yesterday"}]}
+    }
+  }
+}

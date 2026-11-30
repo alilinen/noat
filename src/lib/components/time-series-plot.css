@@ -1,0 +1,7 @@
+.noat-time-series { position: relative; font-family: 'DM Sans', sans-serif; }
+.noat-time-series canvas { touch-action: none; }
+.noat-time-series .u-over, .noat-time-series .u-under, .noat-time-series .u-axis { pointer-events: none; }
+.noat-time-series .u-select { background: color-mix(in srgb, var(--plot-accent) 12%, transparent); border: 1px solid var(--plot-accent); }
+.noat-time-series .u-cursor-x { border-color: var(--plot-accent); opacity: .55; }
+.noat-plot-tooltip { position: absolute; z-index: 4; pointer-events: none; white-space: pre; max-width: 100%; overflow: hidden; border-radius: 5px; padding: 7px 10px; font: 11px/1.5 'DM Sans', sans-serif; box-shadow: 0 2px 10px #00000015; }
+.noat-plot-tooltip[hidden] { display: none; }
