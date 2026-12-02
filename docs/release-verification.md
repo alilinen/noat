@@ -246,3 +246,13 @@ This maintenance release updates package and release metadata; the Docker app im
 - No application behavior changed, so the previously recorded browser and offline checks were not repeated for this metadata update.
 
 This release publishes source and a version tag without changing a running deployment or access controls.
+
+## Patch release 0.1.7 — 2 December 2026
+
+This release combines annual history from bounded monthly packs in memory and includes the environment-template download clarification. It preserves stored chart observations, monthly/annual atomic writes and lease fencing. No migration or UI change is required.
+
+Release preparation passed all 122 app tests, including three build-helper archive compatibility tests; type checking reported no errors or warnings, the production build completed, and the explicit public-output scan found no matches in 924 files. All 12 isolated publication tests passed, including clean-root ancestry, immutable tags, rejected secret/database files and retries.
+
+The dependency audit initially blocked publication on the build-only node-pre-gyp/tar chain. A version-scoped tar 8.0.5 override and compatibility patch resolve those findings without disabling checks; see [patch rationale](../patches/README.md). The normal CI suite exercises the patched callbacks and extraction completion. Both container architectures still require their existing build, hardened smoke-test and vulnerability-scan gates before images are published.
+
+The established publisher appends one exported snapshot to the public GitHub lineage. No original Forgejo ancestry, old tags, private deployment files or credentials are published.

@@ -3,6 +3,8 @@
 **
 !package.json
 !pnpm-lock.yaml
+!patches/
+!patches/**
 !app.config.js
 !server.mjs
 !vite.config.ts

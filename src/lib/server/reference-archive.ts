@@ -92,21 +92,43 @@ export async function importMonth(db: RateDatabase, catalog: readonly Pick<Asset
       if (digest !== hashes.get(code)) changed.push({ code, json, hash: digest, values });
     }
     // A completed response may remove earlier observations in a revision.
-    for (const code of wanted) if (!packs.has(code) && hashes.has(code)) changed.push({ code, json: '[]', hash: await hash('[]'), values: [] });
+    const emptyHash = await hash('[]');
+    for (const code of wanted) if (!packs.has(code) && hashes.has(code) && hashes.get(code) !== emptyHash) changed.push({ code, json: '[]', hash: emptyHash, values: [] });
     const at = new Date(now).toISOString(), year = month.slice(0, 4);
     const statements: RateStatement[] = [];
+    let rowsRead = previous.meta.rows_read;
     // Every mutation is fenced by the lease, including the completion marker.
     const fence = 'EXISTS (SELECT 1 FROM reference_sync WHERE id = 1 AND lease_owner = ?)';
-    for (const pack of changed) {
-      statements.push(db.prepare(`INSERT INTO reference_months(asset_code,month,policy,observations_json,content_hash,fetched_at)
-        SELECT ?,?,?,?,?,? WHERE ${fence} ON CONFLICT(asset_code,month) DO UPDATE SET observations_json=excluded.observations_json,content_hash=excluded.content_hash,fetched_at=excluded.fetched_at`)
-        .bind(pack.code, month, archivePolicy, pack.json, pack.hash, at, owner));
-      // Rebuild only the affected asset-year, in the same atomic batch as its month.
-      statements.push(db.prepare(`INSERT INTO reference_years(asset_code,year,observations_json,fetched_at)
-        SELECT ?,?,COALESCE((SELECT json_group_array(json(value)) FROM (SELECT j.value FROM reference_months m,json_each(m.observations_json) j
-          WHERE m.asset_code=? AND m.month>=? AND m.month<=? ORDER BY json_extract(j.value,'$[0]'))),'[]'),? WHERE ${fence}
-        ON CONFLICT(asset_code,year) DO UPDATE SET observations_json=excluded.observations_json,fetched_at=excluded.fetched_at`)
-        .bind(pack.code, year, pack.code, year + '-01', year + '-12', at, owner));
+    for (let offset = 0; offset < changed.length; offset += 20) {
+      const group = changed.slice(offset, offset + 20);
+      // Read indexed monthly packs, not one database row per expanded observation.
+      // Chunking bounds each response to 240 packs and stays below SQL bind limits.
+      const stored = await db.prepare(`SELECT asset_code,month,observations_json FROM reference_months
+        WHERE asset_code IN (${group.map(() => '?').join(',')}) AND month >= ? AND month <= ? ORDER BY asset_code,month LIMIT ?`)
+        .bind(...group.map(pack => pack.code), year + '-01', year + '-12', group.length * 12)
+        .all<{ asset_code: string; month: string; observations_json: string }>();
+      rowsRead += stored.meta.rows_read;
+      const years = new Map(group.map(pack => [pack.code, [...pack.values]]));
+      for (const row of stored.results) {
+        if (row.month === month) continue; // Replace this month, including removals.
+        if (row.observations_json.length > 8_192) throw new Error('Invalid stored archive month');
+        const values: unknown = JSON.parse(row.observations_json);
+        if (!Array.isArray(values) || values.length > 31 || values.some(value => !Array.isArray(value) || value.length !== 2
+          || !isDate(value[0]) || value[0].slice(0, 7) !== row.month
+          || typeof value[1] !== 'number' || !Number.isFinite(value[1]) || value[1] <= 0)) throw new Error('Invalid stored archive month');
+        years.get(row.asset_code)!.push(...values as DailyValue[]);
+      }
+      for (const pack of group) {
+        const annual = years.get(pack.code)!.sort(([a], [b]) => a.localeCompare(b));
+        statements.push(db.prepare(`INSERT INTO reference_months(asset_code,month,policy,observations_json,content_hash,fetched_at)
+          SELECT ?,?,?,?,?,? WHERE ${fence} ON CONFLICT(asset_code,month) DO UPDATE SET observations_json=excluded.observations_json,content_hash=excluded.content_hash,fetched_at=excluded.fetched_at`)
+          .bind(pack.code, month, archivePolicy, pack.json, pack.hash, at, owner));
+        // The lease protects this read/merge; a takeover fences out every write.
+        // Both packs still commit together, so readers never see a partial revision.
+        statements.push(db.prepare(`INSERT INTO reference_years(asset_code,year,observations_json,fetched_at)
+          SELECT ?,?,?,? WHERE ${fence} ON CONFLICT(asset_code,year) DO UPDATE SET observations_json=excluded.observations_json,fetched_at=excluded.fetched_at`)
+          .bind(pack.code, year, JSON.stringify(annual), at, owner));
+      }
     }
     const observations = [...packs.values()].reduce((n, values) => n + values.length, 0);
     statements.push(db.prepare(`INSERT INTO reference_imports(month,fetched_at,observations,assets) SELECT ?,?,?,? WHERE ${fence}
@@ -116,7 +138,7 @@ export async function importMonth(db: RateDatabase, catalog: readonly Pick<Asset
     const result = await db.batch(statements);
     if (!result.at(-1)?.meta.changes) throw new Error('Archive lease lost');
     return { status: 'imported', month, observations, changed: changed.length,
-      bytes: result.at(-1)?.meta.size_after, rowsRead: result.reduce((n, r) => n + r.meta.rows_read, previous.meta.rows_read), rowsWritten: result.reduce((n, r) => n + r.meta.rows_written, 0) };
+      bytes: result.at(-1)?.meta.size_after, rowsRead: result.reduce((n, r) => n + r.meta.rows_read, rowsRead), rowsWritten: result.reduce((n, r) => n + r.meta.rows_written, 0) };
   } catch (error) {
     const message = error instanceof Error ? error.message : 'Archive import failed';
     await db.prepare('UPDATE reference_sync SET failures=failures+1,last_error=?,retry_at=? WHERE id=1 AND lease_owner=?')

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.7 — 2026-12-02
+
+- Assemble annual history from bounded monthly packs in memory, reducing database reads while retaining the same chart observations and atomic updates.
+- Validate stored monthly packs and cover revisions, removed observations and lease changes with regression tests.
+- Clarify how to download and rename the environment template from GitHub releases.
+- Update the affected build dependency to resolve the release audit findings.
+
+No new database migration is required. Existing rates, history, entered amounts and device preferences remain intact; Pocket, Signal and offline behavior are unchanged.
+
 ## 0.1.6 — 2026-11-30
 
 First packaged GitHub release of the Docker edition.

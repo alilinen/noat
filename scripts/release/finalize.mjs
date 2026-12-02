@@ -26,6 +26,6 @@ const architectures = new Set(manifest.manifests?.filter(value => value.platform
 if (!architectures.has('amd64') || !architectures.has('arm64')) throw new Error('The published image is missing an architecture');
 writeFileSync('/tmp/image-manifest.json', JSON.stringify(manifest, null, 2) + '\n');
 run('node', ['scripts/release/notes.mjs', '/tmp/noat-release-notes.md']);
-if (!existing) run('gh', ['release', 'create', tag, '--verify-tag', '--repo', repo, '--title', `Noat ${tag}`, '--notes-file', '/tmp/noat-release-notes.md', `--latest=${latest}`, 'compose.image.yaml', '.env.example', '/tmp/image-manifest.json']);
+if (!existing) run('gh', ['release', 'create', tag, '--verify-tag', '--repo', repo, '--title', `Noat ${tag}`, '--notes-file', '/tmp/noat-release-notes.md', `--latest=${latest}`, 'compose.image.yaml', '.env.example#.env.example', '/tmp/image-manifest.json']);
 else console.log('Release already exists; preserving its notes and attachments');
 console.log(`Released https://github.com/${repo}/releases/tag/${tag}`);

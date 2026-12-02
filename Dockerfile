@@ -2,6 +2,7 @@ FROM node:24-alpine3.23 AS build
 WORKDIR /app
 RUN corepack enable && corepack prepare pnpm@8.7.6 --activate
 COPY package.json pnpm-lock.yaml ./
+COPY patches/ ./patches/
 RUN pnpm install --frozen-lockfile
 COPY . .
 RUN pnpm build && node scripts/build/package-runtime.mjs

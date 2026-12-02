@@ -7,7 +7,8 @@ upgrades; `latest` follows the newest successfully published stable version. Dev
 ## First installation
 
 Download `compose.image.yaml` and `.env.example` from the same [GitHub release](https://github.com/alilinen/noat/releases).
-Keep them in a dedicated directory. Rename `.env.example` to `.env`, restrict its permissions and set `ORIGIN` to your URL.
+Keep them in a dedicated directory. GitHub saves the template download as `default.env.example`; rename it to `.env`,
+restrict its permissions and set `ORIGIN` to your URL.
 Daily reference data works without keys. Optional providers need your own credentials in `.env` at runtime.
 
 ```sh

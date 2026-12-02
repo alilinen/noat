@@ -1,6 +1,6 @@
 services:
   noat:
-    image: ghcr.io/alilinen/noat:${NOAT_VERSION:-0.1.6}
+    image: ghcr.io/alilinen/noat:${NOAT_VERSION:-0.1.7}
     restart: unless-stopped
     init: true
     env_file: .env

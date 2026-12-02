@@ -1,6 +1,6 @@
 {
   "name": "noat",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "license": "MIT",
   "private": true,
   "type": "module",
@@ -49,5 +49,13 @@
   },
   "imports": {
     "#lib/*": "./src/lib/*"
+  },
+  "pnpm": {
+    "overrides": {
+      "@mapbox/node-pre-gyp@2.0.3>tar": "8.0.5"
+    },
+    "patchedDependencies": {
+      "@mapbox/node-pre-gyp@2.0.3": "patches/@mapbox__node-pre-gyp@2.0.3.patch"
+    }
   }
 }
